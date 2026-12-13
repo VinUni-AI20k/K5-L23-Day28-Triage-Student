@@ -144,9 +144,9 @@
 </section>
 
 <section class="part" id="lich"><h2><span class="n">3</span>Lịch Lab 180 phút</h2>
-  <p>Buổi 4 giờ gồm 1 giờ lý thuyết và 3 giờ lab (180 phút). Phần lab có 45 phút cuối dành cho trình bày, nên thời gian làm việc là <b>135 phút</b>.</p>
+  <p>Buổi 4 giờ gồm 1 giờ lý thuyết và 3 giờ lab (180 phút). Dùng <b>135 phút</b> đầu để làm bài, 40 phút để trình bày và chất vấn, rồi 5 phút để làm exit ticket.</p>
   <div class="bar">
-    <span class="c1" style="flex:10">10</span><span class="c2" style="flex:20">20</span><span class="c3" style="flex:15">15</span><span class="c4" style="flex:45">45</span><span class="c5" style="flex:20">20</span><span class="c1" style="flex:25">25</span><span class="c6" style="flex:45">Trình bày 45</span>
+    <span class="c1" style="flex:10">10</span><span class="c2" style="flex:20">20</span><span class="c3" style="flex:15">15</span><span class="c4" style="flex:45">45</span><span class="c5" style="flex:20">20</span><span class="c1" style="flex:25">25</span><span class="c6" style="flex:40">Trình bày 40</span><span class="c1" style="flex:5" title="Exit ticket · 5 phút">5</span>
   </div>
   <table>
     <tr><th style="width:90px">Phút</th><th>Nội dung</th><th>Sản phẩm</th></tr>
@@ -156,7 +156,8 @@
     <tr><td>45–90</td><td><b>Phân loại</b> mẫu 40 episode: gán nguyên nhân gốc kèm bằng chứng có số</td><td><code>triage.json</code> (và <code>sample40.json</code>)</td></tr>
     <tr><td>90–110</td><td><b>Sửa nhãn</b> có bằng chứng, tối đa 30 thao tác; nộp một lần</td><td><code>fixes.csv</code></td></tr>
     <tr><td>110–135</td><td><b>Báo cáo một trang</b> gửi đội mô hình, chỉ số có trọng số mức độ nghiêm trọng, quyết định Release / Hold / Rework</td><td><code>report/team/group_report.md</code>, <code>decision.md</code>, <code>present.pdf</code></td></tr>
-    <tr><td>135–180</td><td>Trình bày và chất vấn chéo (mục 10)</td><td>Exit ticket (phút 180)</td></tr>
+    <tr><td>135–175</td><td>Trình bày và chất vấn chéo (mục 10)</td><td>Trình bày bằng <code>present.pdf</code></td></tr>
+    <tr><td>175–180</td><td>Từng thành viên làm và gửi exit ticket (mục 11)</td><td>3 câu trả lời cá nhân</td></tr>
   </table>
 </section>
 
@@ -251,8 +252,8 @@ for v1 in (True, False):
     <li><code>decision.md</code>: Release / Hold / Rework, mỗi quyết định có điều kiện và lý do bằng số liệu. Hold là lựa chọn bảo thủ hợp lệ khi chưa đủ chứng cứ.</li>
   </ul>
 
-  <h3>T7 · Trình bày (135–180′)</h3>
-  <p>Xem mục 10.</p>
+  <h3>T7 · Trình bày và exit ticket (135–180′)</h3>
+  <p>Trình bày và chất vấn trong phút 135–175 theo mục 10. Dùng 5 phút cuối làm và gửi exit ticket theo mục 11.</p>
 </section>
 
 <section class="part" id="chu-ky"><h2><span class="n">6</span>Hình dạng episode và mã nguyên nhân</h2>
@@ -376,9 +377,9 @@ set_yaw,sequence_0N,TID,FRAME,1.57,,</code></pre>
   </ul>
 </section>
 
-<section class="part" id="trinh-bay"><h2><span class="n">10</span>Trình bày và chất vấn (45 phút)</h2>
+<section class="part" id="trinh-bay"><h2><span class="n">10</span>Trình bày và chất vấn (40 phút)</h2>
   <ul>
-    <li>Mỗi nhóm trình bày <b>6 phút</b>, sau đó <b>3 phút</b> chất vấn chéo. Nhóm chất vấn đóng vai đội mô hình. Với 5 nhóm: 5 × 9 = 45 phút. Với số nhóm khác, coach chia lại thời lượng.</li>
+    <li>Với 5 nhóm, mỗi nhóm có <b>6 phút</b> trình bày và <b>2 phút</b> chất vấn chéo, tổng cộng 40 phút. Nhóm chất vấn đóng vai đội mô hình. Với số nhóm khác, coach chia lại 40 phút và giữ 5 phút cuối cho exit ticket.</li>
     <li>5 slide (<code>present.pdf</code>): (1) giả thuyết và phương pháp; (2) số liệu tái lập; (3) các lát; (4) kết quả phân loại, kèm bằng chứng; (5) quyết định và điều kiện.</li>
     <li>Nhóm làm phần nâng cao (mục 8.1) thêm slide thứ 6: danh sách tính năng CVAT đề xuất và <b>trình diễn trực tiếp tối đa 2 phút</b> tính năng đã làm; thời gian này nằm trong 6 phút của nhóm.</li>
     <li>Câu hỏi chất vấn phải trích ít nhất một con số trong bài của nhóm được hỏi. “Chưa kiểm” là câu trả lời hợp lệ khi đúng sự thật.</li>
@@ -387,6 +388,7 @@ set_yaw,sequence_0N,TID,FRAME,1.57,,</code></pre>
 </section>
 
 <section class="part" id="exit"><h2><span class="n">11</span>Exit ticket (3 câu)</h2>
+  <p>Từng thành viên làm và gửi phiếu trong phút 175–180 qua kênh coach đã thông báo.</p>
   <ol>
     <li>Nêu một phép đo cho phép phân biệt lỗi do nhãn với lỗi do mô hình khi cả hai cùng cho ra một episode <code>miss</code>, và giải thích vì sao.</li>
     <li>Vì sao phải dùng episode thay cho từng frame lỗi làm đơn vị phân tích? Nêu một ví dụ trong dữ liệu của nhóm mà đếm theo frame cho kết luận khác với đếm theo episode.</li>

@@ -767,15 +767,72 @@ $("#fixExport").onclick = () => {
   const lines = ["op,seq,track,a1,a2,a3,a4"].concat(F.map(fx => [fx.op, fx.seq, fx.track, fx.a1, fx.a2, fx.a3, fx.a4].map(v => csvCell(String(v ?? "").trim())).join(",")));
   download("fixes.csv", lines.join("\n") + "\n", "text/csv");
 };
+function parseFixCsv(text) {
+  const source = text.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+  const rows = [];
+  let row = [], value = "", inQuotes = false, afterQuote = false;
+
+  function finishField(endOfRow) {
+    row.push(value.trim());
+    value = "";
+    afterQuote = false;
+    if (endOfRow) {
+      if (row.some(field => field !== "")) rows.push(row);
+      row = [];
+    }
+  }
+
+  for (let i = 0; i < source.length; i++) {
+    const character = source[i];
+    if (inQuotes) {
+      if (character !== '"') {
+        value += character;
+      } else if (source[i + 1] === '"') {
+        value += '"';
+        i++;
+      } else {
+        inQuotes = false;
+        afterQuote = true;
+      }
+      continue;
+    }
+
+    if (character === "," || character === "\n") {
+      finishField(character === "\n");
+    } else if (character === '"') {
+      if (afterQuote || value.trim()) throw new Error("dấu ngoặc kép ở sai vị trí");
+      value = "";
+      inQuotes = true;
+    } else if (!afterQuote) {
+      value += character;
+    } else if (character !== " " && character !== "\t") {
+      throw new Error("cần dấu phẩy hoặc xuống dòng sau trường có ngoặc kép");
+    }
+  }
+  if (inQuotes) throw new Error("chưa đóng dấu ngoặc kép");
+  finishField(true);
+  return rows;
+}
+
 $("#fixImport").onchange = ev => {
   const file = ev.target.files[0]; if (!file) return;
   file.text().then(txt => {
-    const ls = txt.replace(/^﻿/, "").split(/\r?\n/).filter(l => l.trim());
-    const hd = ls.shift().split(",").map(s => s.trim());
-    if (!["op", "seq", "track", "a1"].every(k => hd.includes(k))) throw new Error("thiếu tiêu đề op,seq,track,a1,a2,a3,a4");
-    const rows = ls.map(l => { const c = l.split(","); const o = {}; hd.forEach((k, i) => o[k] = (c[i] || "").trim()); return o; });
+    const csv = parseFixCsv(txt);
+    const headers = csv.shift() || [];
+    if (!["op", "seq", "track", "a1"].every(key => headers.includes(key))) {
+      throw new Error("thiếu tiêu đề op,seq,track,a1");
+    }
+    if (new Set(headers).size !== headers.length) throw new Error("tiêu đề CSV có cột trùng");
+    const rows = csv.map((fields, i) => {
+      if (fields.length > headers.length) throw new Error(`dòng dữ liệu ${i + 1} có cột thừa`);
+      const {op, seq, track, a1, a2, a3, a4} = Object.fromEntries(
+        headers.map((key, col) => [key, fields[col] ?? ""])
+      );
+      const sequence = fixInteger(seq) ? `sequence_${String(Number(seq)).padStart(2, "0")}` : seq;
+      return newFix({op, seq: sequence, track, a1, a2: a2 ?? "", a3: a3 ?? "", a4: a4 ?? ""});
+    });
     if (ST.fixes.length && !confirm(`Thay ${ST.fixes.length} dòng hiện có bằng ${rows.length} dòng từ tệp?`)) return;
-    ST.fixes = rows.map(r => newFix({op: r.op, seq: /^\d+$/.test(r.seq) ? "sequence_" + r.seq.padStart(2, "0") : r.seq, track: r.track, a1: r.a1, a2: r.a2 || "", a3: r.a3 || "", a4: r.a4 || ""}));
+    ST.fixes = rows;
     save(); renderFixes();
   }).catch(err => alert("Không đọc được fixes.csv: " + err.message));
   ev.target.value = "";

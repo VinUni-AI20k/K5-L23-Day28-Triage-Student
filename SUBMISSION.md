@@ -35,7 +35,7 @@ git clone url_https_repo_nhom
 - **Phút 90.** Trưởng phân loại hợp nhất phần việc, kiểm đủ 40 mục, rồi gửi `triage.json` và `sample40.json` qua kênh nội bộ do coach thông báo.
 - **Phút 110.** Trưởng nhóm commit `ket-qua/fixes.csv` trên nhánh dùng để nộp, rồi tạo và push tag `fixes-d28`. Coach chấm tệp tại commit này đúng một lần.
 - **Phút 135.** Trưởng nhóm commit hồ sơ cuối trên cùng nhánh, tạo và push tag `nop-d28`, rồi push nhánh nộp để hồ sơ cũng hiện trên trang repo.
-- **Phút 180.** Từng thành viên gửi exit ticket theo kênh do coach thông báo. Dùng [mẫu exit ticket](templates/exit_ticket.md).
+- **Phút 175–180.** Từng thành viên dành 5 phút làm và gửi exit ticket theo kênh do coach thông báo. Dùng [mẫu exit ticket](templates/exit_ticket.md).
 
 Kiểm `git status --short` trước khi thêm tệp. Chỉ stage các đường dẫn trong bảng. Dùng `git diff --cached --name-only` trước khi commit để so lại danh sách. Giữ `student_pack/`, ảnh chụp, nhãn đầu vào và các bản xuất tạm ngoài Git. Chỉ chia sẻ hồ sơ theo quyền truy cập mà lớp đã xác nhận.
 

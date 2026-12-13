@@ -140,7 +140,8 @@ gantt
   T4 Phân loại 40 episode     :crit, t4, after t3, 45m
   T5 Sửa nhãn (nộp một lần)   :crit, t5, after t4, 20m
   T6 Báo cáo, quyết định      :t6, after t5, 25m
-  Trình bày, exit ticket      :t7, after t6, 45m
+  Trình bày, chất vấn         :t7, after t6, 40m
+  Exit ticket                :t8, after t7, 5m
 ```
 
 | Phút | Chặng | Sản phẩm |
@@ -151,7 +152,8 @@ gantt
 | 45–90 | T4 Phân loại nguyên nhân gốc cho mẫu 40 episode | `triage.json`, `sample40.json` |
 | 90–110 | T5 Sửa nhãn có bằng chứng, tối đa 30 thao tác | `fixes.csv` (nộp một lần, tag `fixes-d28`) |
 | 110–135 | T6 Báo cáo một trang, quyết định Release / Hold / Rework | `report/team/group_report.md` và báo cáo cá nhân, `decision.md`, `present.pdf` |
-| 135–180 | Trình bày 6′ + chất vấn 3′ mỗi nhóm | exit ticket |
+| 135–175 | Trình bày 6′ và chất vấn 2′ mỗi nhóm nếu lớp có 5 nhóm | Trình bày bằng `present.pdf` |
+| 175–180 | Từng thành viên làm và gửi exit ticket | 3 câu trả lời cá nhân |
 
 ## Công cụ
 
@@ -161,7 +163,7 @@ gantt
 | `python -m evalkit --episodes sequence_0N [--json]` | Liệt kê episode lỗi và bằng chứng của từng episode | Không giới hạn |
 | `python -m evalkit --sample MA_NHOM` | Ghi `ket-qua/sample40.json` | Mẫu cố định theo mã nhóm |
 | `error_triage.html` | Thẻ báo cáo, bản đồ nhiệt episode, mẫu 40 episode, trình xem BEV, gán nguyên nhân, bảng sửa nhãn | Mẫu 40 episode; 30 thao tác sửa |
-| `templates/` | Khuôn cho các tệp chuyên môn | Chép tệp cần dùng sang `ket-qua/` rồi điền |
+| `templates/` | Mẫu hồ sơ theo từng chặng | Xem [đường dẫn từng tệp nộp](SUBMISSION.md#hồ-sơ-nhóm). Sao chép mẫu báo cáo cá nhân vào `report/team/` |
 
 Ghi chú của `error_triage.html` lưu trong trình duyệt (localStorage) theo mã nhóm. Xuất `triage.json` thường xuyên. Trưởng phân loại nhập từng phần vào bản nhóm và xem cảnh báo trùng trước khi xuất bản cuối.
 
