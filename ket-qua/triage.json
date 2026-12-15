@@ -78,5 +78,45 @@
     "ep": "05-id-L1423-33",
     "root_cause": "LBL",
     "evidence": "Người gán nhãn tráo ID 2 xe ở 2 làn cạnh nhau đúng tại f33: từ f30–32 xe L1423 chạy làn x ≈ -8 m và L1427 chạy làn x ≈ -4 m, sang f33 hai nhãn đổi vị trí ngang gần 4 m cho nhau, khiến cả v1 và v2 đều bị đổi ID tại f33."
+  },
+  {
+    "ep": "01-miss-L1214-17",
+    "root_cause": "MDL",
+    "evidence": "Frame 17-24 (7 frame), class 5, cách 27.2m, có 27.5 điểm LiDAR (ít nhất 12 điểm). Bản v1 bắt được frame 17-22 nhưng v2 bỏ sót."
+  },
+  {
+    "ep": "03-fp-P20133-23",
+    "root_cause": "PRC",
+    "evidence": "Frame 23-30 (8 frame), ngay sau khoảng đứt frame 21, hộp dự đoán P20133 bám 148 điểm LiDAR (score 0.954) nhưng hộp nhãn L1261 bị lệch vị trí về sau (cùng kiểu lệch với cặp P20131/L1262), làm IoU < 0.3."
+  },
+  {
+    "ep": "04-fp-P20155-21",
+    "root_cause": "LBL",
+    "evidence": "Frame 21-25 (5 frame), cách 28.7m, cụm 78 điểm LiDAR hình xe rõ nét (4.35x1.81x1.42m, score 0.943) nhưng bị thiếu nhãn GT."
+  },
+  {
+    "ep": "04-miss-L1132-1",
+    "root_cause": "MDL",
+    "evidence": "Frame 1-3 (3 frame), class 5, rất gần (17.2m), rất nhiều điểm LiDAR (104 điểm, ít nhất 55 điểm), nhãn ổn định. Bản v1 bắt được frame 1-2 nhưng v2 bỏ sót."
+  },
+  {
+    "ep": "01-fp-P20206-33",
+    "root_cause": "LBL",
+    "evidence": "Frame 33-38 (6 frame), cách 37m, trung vị 60 điểm LiDAR (f=33 có 8 điểm ở 44.5m), điểm tin cậy 0.831, xe thật nhưng bị thiếu nhãn GT."
+  },
+  {
+    "ep": "04-miss-L1182-20",
+    "root_cause": "SNS",
+    "evidence": "Frame 20-24 (4 frame), cách 30.5m, có 0 điểm LiDAR trong hộp (bị che khuất), cả v1 và v2 đều bỏ sót."
+  },
+  {
+    "ep": "04-miss-L1187-10",
+    "root_cause": "SNS",
+    "evidence": "Frame 10-22 (11 frame), ở rất xa (47.2m), có 0 điểm LiDAR trong hộp, cả v1 và v2 đều bỏ sót."
+  },
+  {
+    "ep": "05-miss-L1527-44",
+    "root_cause": "SNS",
+    "evidence": "Frame 44-47 (4 frame), ở xa (45.7m), có 0 điểm LiDAR trong hộp, cả v1 và v2 đều bỏ sót."
   }
 ]
