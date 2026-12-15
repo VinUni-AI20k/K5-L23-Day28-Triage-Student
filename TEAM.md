@@ -15,7 +15,7 @@
 | 1 | Nguyễn Tấn Dũng | 2A202603031 | Leader |
 | 2 | Quang | 2A202603146 | Thành viên |
 | 3 | Trại | 2A202603176 | Thành viên |
-| 4 | Hương | | Thành viên |
+| 4 | Hoàng Thu Hương | 2A202603143 | Thành viên |
 | 5 | Hùng | 2A202603147 | Thành viên |
 
 ## 3. Quy định làm việc
@@ -33,3 +33,4 @@
 - Đã thống nhất mã nhóm: N01.
 - Đã xác định danh sách thành viên.
 - Đang chờ coach cung cấp student_pack.
+
