@@ -1,20 +1,37 @@
-# Thành viên và phân công · Day 28
+﻿# TEAM — Day 28: Triage
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+## 1. Thông tin nhóm
 
-| Họ và tên | MSSV | Vai trò | Phần việc |
-| --- | --- | --- | --- |
-| | | | |
+- Tên nhóm: Nhóm 01
+- Mã nhóm dùng cho evalkit và giao diện: N01
+- Lớp: K5-L23
+- Số thành viên: 5
+- Nhóm trưởng: Nguyễn Tấn Dũng
 
-| Mã | Vai trò | Dẫn chặng | Việc chính |
-| --- | --- | --- | --- |
-| P1 | Trưởng đánh giá | T2–T3 (10–45′) | Chạy `evalkit`, giữ `metrics_repro.md` và `slices.md`; mọi số đều có tử số và mẫu số |
-| P2 | Trưởng phân loại | T4 (45–90′) | Giữ `triage.json`; mỗi nguyên nhân gốc có bằng chứng bằng số |
-| P3 | Trưởng sửa nhãn | T5 (90–110′) | Giữ `fixes.csv`; mỗi thao tác sửa có bằng chứng LiDAR ghi kèm |
-| P4 | Trưởng báo cáo | T6 (110–135′) | Giữ `report/team/group_report.md`, `decision.md`, `present.pdf` |
-| P5 | Điều phối | cả buổi | Giữ giờ, kiểm mốc nộp và tag, giữ quy tắc bảo mật dữ liệu |
+## 2. Thành viên và phân công
 
-Trưởng đánh giá dẫn cả T2 và T3. Nhóm 5 người có Điều phối riêng. Nhóm 4 người giao Trưởng sửa nhãn kiêm Điều phối. Ở T4, chia 40 episode cho cả nhóm và phản biện chéo ít nhất 5 episode của người khác mỗi người.
+| STT | Thành viên | MSSV | Vai trò |
+|---|---|---|---|
+| 1 | Nguyễn Tấn Dũng | 2A202603031 | P5 - Leader, điều phối, checkpoint, Git và tag |
+| 2 | Quang | 2A202603146 | P1 - Trưởng đánh giá, Metrics và Slices |
+| 3 | Trại | 2A202603176 | P2 - Trưởng phân loại nguyên nhân gốc |
+| 4 | Hoàng Thu Hương | 2A202603143 | P3 - Trưởng sửa nhãn và kiểm soát fixes.csv |
+| 5 | Hùng | 2A202603147 | P4 - Trưởng báo cáo, quyết định và slide |
 
-Điền tệp này trước phút 10. Dùng mã nhóm 2–24 ký tự gồm chữ in hoa không dấu, số, dấu - hoặc _. Giữ nguyên mã đến lúc nộp. Từng thành viên ghi phần đóng góp và điều đã học vào [mẫu báo cáo cá nhân](templates/individual_report.md).
+## 3. Quy định làm việc
+
+- Sử dụng thống nhất mã nhóm N01.
+- Không thay đổi mã nhóm trong quá trình thực hiện.
+- Cả 5 thành viên tham gia phân loại 40 episode.
+- Mỗi thành viên phản biện chéo ít nhất 5 episode.
+- Không chỉnh sửa dữ liệu gốc.
+- Không đưa student_pack lên GitHub.
+- Các kết luận phân loại lỗi phải có bằng chứng.
+
+## 4. Trạng thái T1
+
+- Đã thống nhất mã nhóm: N01.
+- Đã xác định danh sách thành viên.
+- Đang chờ coach cung cấp student_pack.
+
+
