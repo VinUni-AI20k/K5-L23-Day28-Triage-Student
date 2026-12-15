@@ -5,7 +5,11 @@
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| @NEITP | | P1 – Trưởng đánh giá | So sánh v1 và v2 theo từng sequence và toàn bộ dữ liệu trong `metrics_repro.md`. Phân tích ít nhất 4 lát trong `slices.md`. Phân loại mục 01–08 trong mẫu, phản biện 09–13. |
+| @nguyencongquy | | P2 – Trưởng phân loại | Tạo `sample40.json`, hợp nhất `triage.json`, kiểm tra đủ 40 mục có bằng chứng bằng số và gửi hai tệp ở phút 90. Phân loại mục 09–16 trong mẫu, phản biện 17–21. |
+| @phungdanhkhoa | | P3 – Trưởng sửa nhãn | Kiểm tra bằng chứng LiDAR và ID sau khi tách hoặc gộp track. Bàn giao `fixes.csv` với tối đa 30 thao tác trước phút 110. Phân loại mục 17–24 trong mẫu, phản biện 25–29. |
+| @phonghoang30082004 | | P4 – Trưởng báo cáo | Tổng hợp `group_report.md`, ghi quyết định và căn cứ trong `decision.md`, chuẩn bị 5 slide trong `present.pdf` trước phút 135 và điều phối thuyết trình. Phân loại mục 25–32 trong mẫu, phản biện 33–37. |
+| @QuVinh123 | | P5 – Điều phối (Lead) | Chốt mã nhóm, theo dõi tiến độ, kiểm tra quyền đọc của coach và hồ sơ nhóm. Nộp bản sửa ở phút 110 và bài cuối ở phút 135. Phân loại mục 33–40 trong mẫu, phản biện 01–05. |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
