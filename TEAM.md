@@ -1,11 +1,17 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: T012
+- Mã nhóm dùng cho evalkit và giao diện: T012
 
-| Họ và tên | MSSV | Vai trò | Phần việc |
-| --- | --- | --- | --- |
-| | | | |
+| Họ và tên | MSSV | GitHub | Email | Vai trò | Phần việc |
+| --- | --- | --- | --- | --- | --- |
+| Nguyễn Viết Quang | 2A202603056 | quangts2531 | nguyenvietquang25032001@gmail.com | P1 · Trưởng đánh giá | Dẫn T2–T3, chạy `evalkit`, lập `metrics_repro.md` và `slices.md`. |
+| Lê Tuấn Khôi | 2A202603024 | rifujin123 | — | P2 · Trưởng phân loại | Dẫn T4, chia mẫu, hợp nhất và kiểm tra `triage.json`, `sample40.json`. |
+| Nguyễn Trường Giang | 2A202603073 | Derr | truonggiangbg00@gmail.com | P3 · Trưởng sửa nhãn | Dẫn T5, kiểm tra bằng chứng LiDAR và tổng hợp `fixes.csv`. |
+| Phạm Đức Manh | 2A202603079 | PDManh23 | — | P4 · Trưởng báo cáo | Dẫn T6, tổng hợp báo cáo nhóm, `decision.md` và `present.pdf`. |
+| Bùi Thị Thường | 2A202603136 | viewer1102 | — | P5 · Điều phối | Theo dõi thời gian, mốc nộp, tag và quy định bảo mật; kiểm tra hồ sơ đầy đủ. |
+
+Ở T4, chia mẫu 40 episode theo thứ tự hiển thị: Quang 1–8, Khôi 9–16, Giang 17–24, Manh 25–32, Thường 33–40. Mỗi người phản biện ít nhất 5 episode của người tiếp theo trong danh sách; Thường phản biện phần của Quang. Khôi tổng hợp và xử lý các trường hợp chưa thống nhất.
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
