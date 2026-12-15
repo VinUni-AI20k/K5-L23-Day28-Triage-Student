@@ -1,47 +1,47 @@
-# Báo cáo gửi đội mô hình — Nhóm <tên>
+# Báo cáo gửi đội mô hình — Nhóm T012
 
-Một trang. Chỉ ghi số tổng hợp; không dán ảnh, nhãn hay số liệu từng hộp của dữ liệu VinFast.
+> **Bản báo cáo đang hoàn thiện.** T2–T3, phép tính trọng số và bản triage tạm 40/40 đã có; các mã nguyên nhân chưa kiểm trực quan/phản biện, sửa nhãn và quyết định cuối còn chờ xác nhận.
 
-## Kết luận ngắn (2 câu)
+## Kết luận ngắn
 
-…
+Đã tái lập recall v1 83,38% (5683/6816) → v2 79,78% (5438/6816), giảm 3,59 điểm phần trăm; IDSW 49 → 94. Đề xuất Hold trong lúc kiểm class 5 và phân loại mẫu: class 5 mất 210/245 lượt khớp, nhưng chưa đủ chứng cứ quy suy giảm cho lỗi nhãn hay mô hình.
 
-## Suy giảm recall và phân loại nguyên nhân
+## Nguyên nhân trong mẫu v2
 
-Recall gộp v1 = … (TP / số hộp nhãn), v2 = … (TP / số hộp nhãn). Chênh lệch = … điểm phần trăm.
-
-| Nguyên nhân | Số episode trong mẫu v2 | Số đã phân loại dùng làm mẫu số |
+| Mã nguyên nhân tạm | Số episode | Mẫu số bản nháp |
 | --- | --- | --- |
-| MDL | | |
-| LBL | | |
-| SNS | | |
-| PRC | | |
+| MDL | 23 | 40 |
+| LBL | 10 | 40 |
+| SNS | 6 | 40 |
+| PRC | 1 | 40 |
 
-Nếu ước lượng phần chênh lệch recall theo nguyên nhân, ghi cách so cùng hộp và frame giữa hai bản, cách xử lý mẫu ưu tiên loại lỗi và giả định còn lại. Ghi “chưa đủ chứng cứ để quy phần chênh lệch” khi dữ liệu chỉ hỗ trợ mô tả mẫu v2.
+40 mã trên được đề xuất từ phép đo số/v1–v2; chưa được kiểm trực quan hoặc coach xác nhận. Có 24 mục mức hỗ trợ vừa và 16 mục mức thấp; đây không phải xác suất đúng. Mẫu ưu tiên loại lỗi, có thể chồng hộp/frame; chưa quy phần giảm recall theo các tỉ lệ nguyên nhân này.
 
 ## Căn cứ sửa nhãn
 
-Ghi số thứ tự thao tác trong `fixes.csv`, lý do và phép đo LiDAR đã kiểm. Ghi phần chất lượng nhãn khôi phục khi coach trả kết quả.
+Chưa có `fixes.csv`; cần xác minh LiDAR ở T4–T5, ghi căn cứ theo từng dòng sửa và kết quả tổng hợp coach trả. Không dùng độ khớp dự đoán làm căn cứ sửa.
 
-## Phát hiện
+## Phát hiện và khuyến nghị
 
-| # | Nguyên nhân gốc | Bằng chứng (số) | Khuyến nghị | Ưu tiên |
+| # | Nguyên nhân / trạng thái | Bằng chứng số | Khuyến nghị | Ưu tiên |
 | --- | --- | --- | --- | --- |
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 | MDL/LBL chưa tách | Class 5: 441/522 → 231/522, giảm 40,23 điểm | Kiểm class, nhãn và LiDAR/v1 của episode liên quan | P0 |
+| 2 | SNS/LBL là giả thuyết | <8 điểm: 73/888 → 71/888; chỉ mất 2 lượt khớp | Kiểm độ hỗ trợ LiDAR; không quy suy giảm mới chủ yếu cho lát này | P1 |
+| 3 | PRC cần kiểm theo sequence | Seq04 gần đứt giảm 7,26 điểm; ngoài cửa sổ giảm 2,09 | Kiểm frame trước/sau khoảng đứt và nhiều track đồng thời | P1 |
 
 ## Recall có trọng số theo class
 
-Ghi trọng số dương của từng class nhãn và lý do chọn. Dùng cùng bộ trọng số cho v1 và v2.
+Chọn w1=w2=w3=w4=1, w5=2 để kiểm độ nhạy khi ưu tiên class suy giảm mạnh nhất trên 522 hộp (210/245 lượt khớp bị mất). Trọng số chọn sau khi xem lát, chỉ là ưu tiên phân tích; chưa đại diện mức nguy hại sản phẩm hay ý nghĩa class chưa được đối chiếu hướng dẫn Ngày 24. Dùng đúng cùng trọng số và khớp cho v1/v2.
 
-| Phiên bản | Tổng trọng số hộp nhãn đã khớp | Tổng trọng số mọi hộp nhãn | Recall có trọng số |
+| Bản | Tổng trọng số nhãn khớp | Tổng trọng số mọi nhãn | Recall trọng số |
 | --- | --- | --- | --- |
-| v1 | | | |
-| v2 | | | |
+| v1 | 6124 | 7338 | 83,46% |
+| v2 | 5669 | 7338 | 77,26% |
 
-So với recall thường, mức chênh lệch v1 → v2 thay đổi thế nào? Báo IDSW riêng theo số lần đổi ID.
+Giảm 6,20 điểm có trọng số, so với 3,59 điểm thường. IDSW báo riêng: 49 → 94.
 
-## Quyết định: Release / Hold / Rework — điều kiện: …
+## Quyết định đề xuất: Hold
 
-Chi tiết trong `ket-qua/decision.md`.
+Điều kiện xem lại: hoàn tất bằng chứng 40 episode, kiểm sửa nhãn có căn cứ và đo lại các lát ưu tiên. Nhóm xác nhận quyết định cuối trong `ket-qua/decision.md`; chưa nộp tag fixes hay hồ sơ cuối.
+
+Cách kiểm gợi ý AI: đã đối chiếu mẫu T012, số đo thực tế, giả thuyết thay thế và phép kiểm cần làm; đã kiểm schema và hàm nhập HTML. Kiểm đúng nguyên nhân bằng trực quan/phản biện và xác nhận phạm vi AI với coach vẫn chưa hoàn tất.

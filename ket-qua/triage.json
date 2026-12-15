@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "04-id-P20072-16",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp dự đoán v2 trung vị 12, nhỏ nhất 12; khoảng cách trung vị 42,96 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 9 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,21 lần, nhảy hướng lớn nhất 3,28 độ; tốc độ nhãn sau bù ego trung vị 0,07, lớn nhất 0,08 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau; hai track nhãn ở hai phía có 12 frame chung trong toàn sequence. V2 dùng một pred ID khớp sang ID nhãn khác, còn v1 phân biệt bằng hai pred ID ở hai lần tương ứng; nghi v2 gộp/chuyển định danh. Giả thuyết khác và phép kiểm: LBL đổi nhãn hoặc tương tác khi che khuất vẫn có thể xảy ra; kiểm hai ID nhãn có thực sự là hai vật và xem đường đi của từng vật quanh lần đổi."
+  },
+  {
+    "ep": "05-cls-L1199-8",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: cls ở 4 frame; điểm trong hộp nhãn trung vị 465,5, nhỏ nhất 35; khoảng cách trung vị 24,76 m; 0/4 frame lỗi trong cửa sổ gần đứt; trung vị 8 track lỗi khác cùng frame; v1 khớp 4/4 và v2 khớp 4/4 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,04 lần, nhảy hướng lớn nhất 1,25 độ; tốc độ nhãn sau bù ego trung vị 8,35, lớn nhất 9,05 m/s; trên 4 cặp, v1/v2 cùng class 4 cặp, v1 cùng class nhãn 0 cặp. V1 và v2 thống nhất class ở mọi cặp kiểm nhưng cùng khác class nhãn; nghi nhãn class sai, chưa coi đồng thuận hai model là chuẩn. Giả thuyết khác và phép kiểm: MDL nhầm class chung ở hai phiên bản vẫn có thể xảy ra; đối chiếu định nghĩa class Ngày 24 và đặc trưng vật bằng LiDAR/ngữ cảnh trước khi sửa class."
+  },
+  {
+    "ep": "01-cls-L1385-50",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: cls ở 5 frame; điểm trong hộp nhãn trung vị 157,5, nhỏ nhất 154; khoảng cách trung vị 34,12 m; 0/5 frame lỗi trong cửa sổ gần đứt; trung vị 13 track lỗi khác cùng frame; v1 khớp 5/5 và v2 khớp 5/5 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,55 lần, nhảy hướng lớn nhất 0,89 độ; tốc độ nhãn sau bù ego trung vị 0,04, lớn nhất 3,28 m/s; trên 5 cặp, v1/v2 cùng class 5 cặp, v1 cùng class nhãn 0 cặp. V1 và v2 thống nhất class ở mọi cặp kiểm nhưng cùng khác class nhãn; nghi nhãn class sai, chưa coi đồng thuận hai model là chuẩn. Giả thuyết khác và phép kiểm: MDL nhầm class chung ở hai phiên bản vẫn có thể xảy ra; đối chiếu định nghĩa class Ngày 24 và đặc trưng vật bằng LiDAR/ngữ cảnh trước khi sửa class."
+  },
+  {
+    "ep": "03-id-P20230-47",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp dự đoán v2 trung vị 24, nhỏ nhất 24; khoảng cách trung vị 32,09 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 13 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,02 lần, nhảy hướng lớn nhất 1,59 độ; tốc độ nhãn sau bù ego trung vị 0,02, lớn nhất 0,03 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau; hai track nhãn ở hai phía có 16 frame chung trong toàn sequence. V2 dùng một pred ID khớp sang ID nhãn khác, còn v1 phân biệt bằng hai pred ID ở hai lần tương ứng; nghi v2 gộp/chuyển định danh. Giả thuyết khác và phép kiểm: LBL đổi nhãn hoặc tương tác khi che khuất vẫn có thể xảy ra; kiểm hai ID nhãn có thực sự là hai vật và xem đường đi của từng vật quanh lần đổi."
+  },
+  {
+    "ep": "04-cls-L1268-20",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: cls ở 4 frame; điểm trong hộp nhãn trung vị 147, nhỏ nhất 92; khoảng cách trung vị 27,02 m; 0/4 frame lỗi trong cửa sổ gần đứt; trung vị 27 track lỗi khác cùng frame; v1 khớp 4/4 và v2 khớp 4/4 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,13 lần, nhảy hướng lớn nhất 175,35 độ; tốc độ nhãn sau bù ego trung vị 7,05, lớn nhất 8,31 m/s; trên 4 cặp, v1/v2 cùng class 0 cặp, v1 cùng class nhãn 4 cặp. V1 phù hợp class nhãn nhiều hơn v2 trên cùng hộp-frame; bất đồng mới nghiêng về lỗi phân lớp v2. Giả thuyết khác và phép kiểm: LBL class vẫn có thể sai; kiểm định nghĩa class Ngày 24 và vật thực tế, không lấy class v1 hoặc v2 làm nhãn chuẩn."
+  },
+  {
+    "ep": "05-id-L1117-3",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp nhãn trung vị 11, nhỏ nhất 11; khoảng cách trung vị 38,87 m; 1/1 frame lỗi trong cửa sổ gần đứt; trung vị 5 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,15 lần, nhảy hướng lớn nhất 13,59 độ; tốc độ nhãn sau bù ego trung vị 12,89, lớn nhất 13,94 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau. Đã xác nhận bất đồng định danh nhưng phép đo số chưa đủ quy cho nhãn, cảm biến hay quy trình; giữ MDL làm giả thuyết làm việc. Giả thuyết khác và phép kiểm: LBL hoặc PRC còn có thể xảy ra; kiểm từng vật qua ranh giới, đối chiếu v1 và các track khác trong cùng frame."
+  },
+  {
+    "ep": "02-size-L1140-4",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: size ở 9 frame; điểm trong hộp nhãn trung vị 582,5, nhỏ nhất 60; khoảng cách trung vị 38,31 m; 0/9 frame lỗi trong cửa sổ gần đứt; trung vị 8 track lỗi khác cùng frame; v1 khớp 9/9 và v2 khớp 9/9 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,18 lần, nhảy hướng lớn nhất 6,32 độ; tốc độ nhãn sau bù ego trung vị 6,4, lớn nhất 7,12 m/s; trung vị tỉ lệ kích thước lớn nhất theo hai chiều: v1/nhãn 1,04, v2/nhãn 1,63, v1/v2 1,61 lần. Kích thước v1 gần nhãn hơn rõ rệt trong khi v2 lệch vượt ngưỡng episode; ủng hộ lỗi ước lượng kích thước v2. Giả thuyết khác và phép kiểm: LBL sai kích thước hoặc nhãn nhảy vẫn cần kiểm; đo biên chùm điểm qua nhiều frame và chiều dài/rộng/cao, không ép nhãn khớp v1 hay v2."
+  },
+  {
+    "ep": "01-id-P20122-26",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp dự đoán v2 trung vị 78, nhỏ nhất 78; khoảng cách trung vị 35,92 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 8 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,12 lần, nhảy hướng lớn nhất 3,26 độ; tốc độ nhãn sau bù ego trung vị 12,88, lớn nhất 13,07 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau; hai track nhãn ở hai phía có 10 frame chung trong toàn sequence. V2 dùng một pred ID khớp sang ID nhãn khác, còn v1 phân biệt bằng hai pred ID ở hai lần tương ứng; nghi v2 gộp/chuyển định danh. Giả thuyết khác và phép kiểm: LBL đổi nhãn hoặc tương tác khi che khuất vẫn có thể xảy ra; kiểm hai ID nhãn có thực sự là hai vật và xem đường đi của từng vật quanh lần đổi."
+  },
+  {
+    "ep": "05-size-L1145-3",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: size ở 1 frame; điểm trong hộp nhãn trung vị 32, nhỏ nhất 32; khoảng cách trung vị 58,15 m; 1/1 frame lỗi trong cửa sổ gần đứt; trung vị 5 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1 lần, nhảy hướng lớn nhất 0 độ; trung vị tỉ lệ kích thước lớn nhất theo hai chiều: v1/nhãn 1,02, v2/nhãn 1,58, v1/v2 1,61 lần. Kích thước v1 gần nhãn hơn rõ rệt trong khi v2 lệch vượt ngưỡng episode; ủng hộ lỗi ước lượng kích thước v2. Giả thuyết khác và phép kiểm: LBL sai kích thước hoặc nhãn nhảy vẫn cần kiểm; đo biên chùm điểm qua nhiều frame và chiều dài/rộng/cao, không ép nhãn khớp v1 hay v2."
+  },
+  {
+    "ep": "02-id-P20092-22",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp dự đoán v2 trung vị 52, nhỏ nhất 52; khoảng cách trung vị 38,64 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 3 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,09 lần, nhảy hướng lớn nhất 1,61 độ; tốc độ nhãn sau bù ego trung vị 9,69, lớn nhất 9,89 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau; hai track nhãn ở hai phía có 12 frame chung trong toàn sequence. V2 dùng một pred ID khớp sang ID nhãn khác, còn v1 phân biệt bằng hai pred ID ở hai lần tương ứng; nghi v2 gộp/chuyển định danh. Giả thuyết khác và phép kiểm: LBL đổi nhãn hoặc tương tác khi che khuất vẫn có thể xảy ra; kiểm hai ID nhãn có thực sự là hai vật và xem đường đi của từng vật quanh lần đổi."
+  },
+  {
+    "ep": "03-id-L1261-49",
+    "root_cause": "SNS",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 14,82 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 13 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,04 lần, nhảy hướng lớn nhất 0,31 độ; tốc độ nhãn sau bù ego trung vị 0,03, lớn nhất 0,03 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau. Lỗi đổi ID xuất hiện khi hỗ trợ LiDAR ít và v1 cũng không giữ ID; không có dấu hiệu nhãn nhảy hình dạng trong cửa sổ kiểm. Giả thuyết khác và phép kiểm: LBL sai ID hoặc MDL cùng yếu khi bị che vẫn có thể xảy ra; xem số điểm và đường đi lúc vật rõ hơn, kiểm nhãn có giữ đúng vật qua các frame ít điểm hay không."
+  },
+  {
+    "ep": "04-id-P20108-16",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp dự đoán v2 trung vị 81, nhỏ nhất 81; khoảng cách trung vị 37,79 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 9 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,06 lần, nhảy hướng lớn nhất 2,17 độ; tốc độ nhãn sau bù ego trung vị 3,39, lớn nhất 6,27 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau; hai track nhãn ở hai phía có 12 frame chung trong toàn sequence. V2 dùng một pred ID khớp sang ID nhãn khác, còn v1 phân biệt bằng hai pred ID ở hai lần tương ứng; nghi v2 gộp/chuyển định danh. Giả thuyết khác và phép kiểm: LBL đổi nhãn hoặc tương tác khi che khuất vẫn có thể xảy ra; kiểm hai ID nhãn có thực sự là hai vật và xem đường đi của từng vật quanh lần đổi."
+  },
+  {
+    "ep": "01-id-P20271-54",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 3 frame; điểm trong hộp dự đoán v2 trung vị 135, nhỏ nhất 13; khoảng cách trung vị 34,02 m; 0/3 frame lỗi trong cửa sổ gần đứt; trung vị 10 track lỗi khác cùng frame; v1 khớp 3/3 và v2 khớp 3/3 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,35 lần, nhảy hướng lớn nhất 1,31 độ; tốc độ nhãn sau bù ego trung vị 0,05, lớn nhất 3,32 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với cùng pred ID v1; hai track nhãn ở hai phía có 9 frame chung trong toàn sequence. Đã xác nhận bất đồng định danh nhưng phép đo số chưa đủ quy cho nhãn, cảm biến hay quy trình; giữ MDL làm giả thuyết làm việc. Giả thuyết khác và phép kiểm: LBL hoặc PRC còn có thể xảy ra; kiểm từng vật qua ranh giới, đối chiếu v1 và các track khác trong cùng frame."
+  },
+  {
+    "ep": "04-id-L1337-32",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp nhãn trung vị 28, nhỏ nhất 28; khoảng cách trung vị 46,1 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 5 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,07 lần, nhảy hướng lớn nhất 5,46 độ; tốc độ nhãn sau bù ego trung vị 12,85, lớn nhất 12,92 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với cùng pred ID v1. V1 giữ cùng ID qua ranh giới trong khi v2 đổi ID trên cùng track nhãn, ủng hộ suy giảm theo dõi của v2. Giả thuyết khác và phép kiểm: LBL liên kết sai hoặc SNS vẫn có thể gây khớp nhầm; kiểm LiDAR, sự liên tục vật và ID trước/sau, nhất là khi ít điểm hoặc gần khoảng đứt."
+  },
+  {
+    "ep": "05-size-L1415-29",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: size ở 1 frame; điểm trong hộp nhãn trung vị 86, nhỏ nhất 86; khoảng cách trung vị 44,91 m; 1/1 frame lỗi trong cửa sổ gần đứt; trung vị 2 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1 lần, nhảy hướng lớn nhất 0 độ; trung vị tỉ lệ kích thước lớn nhất theo hai chiều: v1/nhãn 1,07, v2/nhãn 1,57, v1/v2 1,61 lần. Kích thước v1 gần nhãn hơn rõ rệt trong khi v2 lệch vượt ngưỡng episode; ủng hộ lỗi ước lượng kích thước v2. Giả thuyết khác và phép kiểm: LBL sai kích thước hoặc nhãn nhảy vẫn cần kiểm; đo biên chùm điểm qua nhiều frame và chiều dài/rộng/cao, không ép nhãn khớp v1 hay v2."
+  },
+  {
+    "ep": "05-size-L1187-7",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: size ở 1 frame; điểm trong hộp nhãn trung vị 26, nhỏ nhất 26; khoảng cách trung vị 68,27 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 7 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,69 lần, nhảy hướng lớn nhất 1,32 độ; tốc độ nhãn sau bù ego trung vị 10,92, lớn nhất 11,68 m/s; trung vị tỉ lệ kích thước lớn nhất theo hai chiều: v1/nhãn 1,03, v2/nhãn 1,56, v1/v2 1,61 lần. Kích thước v1 gần nhãn hơn rõ rệt trong khi v2 lệch vượt ngưỡng episode; ủng hộ lỗi ước lượng kích thước v2. Giả thuyết khác và phép kiểm: LBL sai kích thước hoặc nhãn nhảy vẫn cần kiểm; đo biên chùm điểm qua nhiều frame và chiều dài/rộng/cao, không ép nhãn khớp v1 hay v2."
+  },
+  {
+    "ep": "03-id-L1131-8",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp nhãn trung vị 1598, nhỏ nhất 1598; khoảng cách trung vị 6,75 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 5 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,06 lần, nhảy hướng lớn nhất 1,19 độ; tốc độ nhãn sau bù ego trung vị 0,15, lớn nhất 0,61 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với cùng pred ID v1. V1 giữ cùng ID qua ranh giới trong khi v2 đổi ID trên cùng track nhãn, ủng hộ suy giảm theo dõi của v2. Giả thuyết khác và phép kiểm: LBL liên kết sai hoặc SNS vẫn có thể gây khớp nhầm; kiểm LiDAR, sự liên tục vật và ID trước/sau, nhất là khi ít điểm hoặc gần khoảng đứt."
+  },
+  {
+    "ep": "01-id-L1103-5",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp nhãn trung vị 23, nhỏ nhất 23; khoảng cách trung vị 41,6 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 3 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,11 lần, nhảy hướng lớn nhất 15 độ; tốc độ nhãn sau bù ego trung vị 1,28, lớn nhất 1,3 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với cùng pred ID v1. V1 giữ cùng ID qua ranh giới trong khi v2 đổi ID trên cùng track nhãn, ủng hộ suy giảm theo dõi của v2. Giả thuyết khác và phép kiểm: LBL liên kết sai hoặc SNS vẫn có thể gây khớp nhầm; kiểm LiDAR, sự liên tục vật và ID trước/sau, nhất là khi ít điểm hoặc gần khoảng đứt."
+  },
+  {
+    "ep": "03-id-L1329-47",
+    "root_cause": "SNS",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 22,21 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 13 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,04 lần, nhảy hướng lớn nhất 1,21 độ; tốc độ nhãn sau bù ego trung vị 0,08, lớn nhất 0,13 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau. Lỗi đổi ID xuất hiện khi hỗ trợ LiDAR ít và v1 cũng không giữ ID; không có dấu hiệu nhãn nhảy hình dạng trong cửa sổ kiểm. Giả thuyết khác và phép kiểm: LBL sai ID hoặc MDL cùng yếu khi bị che vẫn có thể xảy ra; xem số điểm và đường đi lúc vật rõ hơn, kiểm nhãn có giữ đúng vật qua các frame ít điểm hay không."
+  },
+  {
+    "ep": "02-id-L1221-24",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp nhãn trung vị 24, nhỏ nhất 24; khoảng cách trung vị 36,88 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 3 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,16 lần, nhảy hướng lớn nhất 15 độ; tốc độ nhãn sau bù ego trung vị 1,07, lớn nhất 1,1 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với cùng pred ID v1. V1 giữ cùng ID qua ranh giới trong khi v2 đổi ID trên cùng track nhãn, ủng hộ suy giảm theo dõi của v2. Giả thuyết khác và phép kiểm: LBL liên kết sai hoặc SNS vẫn có thể gây khớp nhầm; kiểm LiDAR, sự liên tục vật và ID trước/sau, nhất là khi ít điểm hoặc gần khoảng đứt."
+  },
+  {
+    "ep": "03-id-L1329-51",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp nhãn trung vị 78, nhỏ nhất 78; khoảng cách trung vị 22,23 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 7 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,07 lần, nhảy hướng lớn nhất 0,99 độ; tốc độ nhãn sau bù ego trung vị 0,06, lớn nhất 0,08 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau. Đã xác nhận bất đồng định danh nhưng phép đo số chưa đủ quy cho nhãn, cảm biến hay quy trình; giữ MDL làm giả thuyết làm việc. Giả thuyết khác và phép kiểm: LBL hoặc PRC còn có thể xảy ra; kiểm từng vật qua ranh giới, đối chiếu v1 và các track khác trong cùng frame."
+  },
+  {
+    "ep": "03-cls-L1112-7",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: cls ở 1 frame; điểm trong hộp nhãn trung vị 1038, nhỏ nhất 1038; khoảng cách trung vị 12,76 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 3 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,12 lần, nhảy hướng lớn nhất 3,77 độ; tốc độ nhãn sau bù ego trung vị 0,14, lớn nhất 0,18 m/s; trên 1 cặp, v1/v2 cùng class 1 cặp, v1 cùng class nhãn 0 cặp. V1 và v2 thống nhất class ở mọi cặp kiểm nhưng cùng khác class nhãn; nghi nhãn class sai, chưa coi đồng thuận hai model là chuẩn. Giả thuyết khác và phép kiểm: MDL nhầm class chung ở hai phiên bản vẫn có thể xảy ra; đối chiếu định nghĩa class Ngày 24 và đặc trưng vật bằng LiDAR/ngữ cảnh trước khi sửa class."
+  },
+  {
+    "ep": "04-id-P20162-23",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp dự đoán v2 trung vị 286, nhỏ nhất 286; khoảng cách trung vị 19,08 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 37 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,15 lần, nhảy hướng lớn nhất 2,37 độ; tốc độ nhãn sau bù ego trung vị 7,25, lớn nhất 9,31 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau; hai track nhãn ở hai phía có 6 frame chung trong toàn sequence. V2 dùng một pred ID khớp sang ID nhãn khác, còn v1 phân biệt bằng hai pred ID ở hai lần tương ứng; nghi v2 gộp/chuyển định danh. Giả thuyết khác và phép kiểm: LBL đổi nhãn hoặc tương tác khi che khuất vẫn có thể xảy ra; kiểm hai ID nhãn có thực sự là hai vật và xem đường đi của từng vật quanh lần đổi."
+  },
+  {
+    "ep": "01-id-L1114-18",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp nhãn trung vị 58, nhỏ nhất 58; khoảng cách trung vị 47,58 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 4 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,07 lần, nhảy hướng lớn nhất 3,01 độ; tốc độ nhãn sau bù ego trung vị 10,03, lớn nhất 10,29 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với cùng pred ID v1. V1 giữ cùng ID qua ranh giới trong khi v2 đổi ID trên cùng track nhãn, ủng hộ suy giảm theo dõi của v2. Giả thuyết khác và phép kiểm: LBL liên kết sai hoặc SNS vẫn có thể gây khớp nhầm; kiểm LiDAR, sự liên tục vật và ID trước/sau, nhất là khi ít điểm hoặc gần khoảng đứt."
+  },
+  {
+    "ep": "03-miss-L1337-39",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 14 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 32,67 m; 0/14 frame lỗi trong cửa sổ gần đứt; trung vị 9,5 track lỗi khác cùng frame; v1 khớp 0/14 và v2 khớp 0/14 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,23 lần, nhảy hướng lớn nhất 179,06 độ; tốc độ nhãn sau bù ego trung vị 0,16, lớn nhất 0,57 m/s. Miss đi kèm bất thường hình dạng/hướng/chuyển động của nhãn và v1 cũng khớp ít; nghi vấn nhãn cần được kiểm trước. Giả thuyết khác và phép kiểm: SNS hoặc MDL ở cả hai phiên bản vẫn có thể xảy ra; so nhãn với chùm điểm và xem bất thường có nằm đúng frame miss hay chỉ ở frame lân cận."
+  },
+  {
+    "ep": "04-miss-L1370-42",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 4 frame; điểm trong hộp nhãn trung vị 24, nhỏ nhất 17; khoảng cách trung vị 68,41 m; 0/4 frame lỗi trong cửa sổ gần đứt; trung vị 2,5 track lỗi khác cùng frame; v1 khớp 0/4 và v2 khớp 0/4 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,18 lần, nhảy hướng lớn nhất 6,82 độ; tốc độ nhãn sau bù ego trung vị 11,95, lớn nhất 12,84 m/s. Miss có hỗ trợ LiDAR nhưng phép đo số chưa đủ chứng minh nhãn sai hoặc lỗi đồng bộ; giữ MDL tạm. Giả thuyết khác và phép kiểm: LBL và PRC vẫn còn khả năng; kiểm chùm điểm, nhãn, v1/v2 và cụm track cùng thời điểm để phân biệt."
+  },
+  {
+    "ep": "04-fp-P20268-56",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: fp ở 4 frame; điểm trong hộp dự đoán v2 trung vị 207,5, nhỏ nhất 20; khoảng cách trung vị 25,27 m; 0/4 frame lỗi trong cửa sổ gần đứt; trung vị 3 track lỗi khác cùng frame; dự đoán v1 có BEV IoU ≥0,3 với v2 ở 4/4 frame; IoU tốt nhất trung vị 1. V2 có hỗ trợ LiDAR và có dự đoán v1 chồng hình học ở mọi frame kiểm nhưng không khớp nhãn; nghi nhãn thiếu vật. Giả thuyết khác và phép kiểm: MDL cùng phát hiện nhầm cấu trúc nền vẫn có thể xảy ra; xác nhận chùm điểm là một vật thuộc class cần gán nhãn và kiểm nhãn lân cận trước khi kết luận thiếu nhãn."
+  },
+  {
+    "ep": "04-miss-L1301-22",
+    "root_cause": "SNS",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 3 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 34,88 m; 0/3 frame lỗi trong cửa sổ gần đứt; trung vị 30 track lỗi khác cùng frame; v1 khớp 0/3 và v2 khớp 0/3 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,29 lần, nhảy hướng lớn nhất 2,26 độ; tốc độ nhãn sau bù ego trung vị 0,14, lớn nhất 0,27 m/s. Ít điểm LiDAR và cả hai phiên bản đều khớp ít/không khớp, phù hợp giả thuyết quan sát yếu hơn là suy giảm riêng v2. Giả thuyết khác và phép kiểm: LBL lệch/thừa hộp vẫn có thể tạo số điểm thấp; kiểm xem có chùm điểm của vật nằm cạnh hộp và số điểm có hồi phục khi vật rõ hơn hay không."
+  },
+  {
+    "ep": "04-miss-L1393-52",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 3 frame; điểm trong hộp nhãn trung vị 90, nhỏ nhất 26; khoảng cách trung vị 16,77 m; 0/3 frame lỗi trong cửa sổ gần đứt; trung vị 2 track lỗi khác cùng frame; v1 khớp 3/3 và v2 khớp 0/3 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,2 lần, nhảy hướng lớn nhất 25 độ; tốc độ nhãn sau bù ego trung vị 0,17, lớn nhất 0,21 m/s. V1 khớp hầu hết cùng hộp-frame mà v2 bỏ sót; hỗ trợ LiDAR và đối chiếu phiên bản ủng hộ suy giảm v2. Giả thuyết khác và phép kiểm: LBL khớp nhầm ở v1 hoặc PRC vẫn có thể xảy ra; xác nhận nhãn bám vật và so frame trước/sau, các track khác quanh khoảng đứt."
+  },
+  {
+    "ep": "03-miss-L1262-38",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 12 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 9,41 m; 0/12 frame lỗi trong cửa sổ gần đứt; trung vị 9,5 track lỗi khác cùng frame; v1 khớp 0/12 và v2 khớp 0/12 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,06 lần, nhảy hướng lớn nhất 2,55 độ; tốc độ nhãn sau bù ego trung vị 0,18, lớn nhất 11,2 m/s. Miss đi kèm bất thường hình dạng/hướng/chuyển động của nhãn và v1 cũng khớp ít; nghi vấn nhãn cần được kiểm trước. Giả thuyết khác và phép kiểm: SNS hoặc MDL ở cả hai phiên bản vẫn có thể xảy ra; so nhãn với chùm điểm và xem bất thường có nằm đúng frame miss hay chỉ ở frame lân cận."
+  },
+  {
+    "ep": "03-miss-L1183-17",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 4 frame; điểm trong hộp nhãn trung vị 136,5, nhỏ nhất 50; khoảng cách trung vị 14,63 m; 2/4 frame lỗi trong cửa sổ gần đứt; trung vị 8 track lỗi khác cùng frame; v1 khớp 4/4 và v2 khớp 0/4 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1 lần, nhảy hướng lớn nhất 62 độ; tốc độ nhãn sau bù ego trung vị 0,13, lớn nhất 0,17 m/s. V1 khớp hầu hết cùng hộp-frame mà v2 bỏ sót; hỗ trợ LiDAR và đối chiếu phiên bản ủng hộ suy giảm v2. Giả thuyết khác và phép kiểm: LBL khớp nhầm ở v1 hoặc PRC vẫn có thể xảy ra; xác nhận nhãn bám vật và so frame trước/sau, các track khác quanh khoảng đứt."
+  },
+  {
+    "ep": "01-miss-L1394-47",
+    "root_cause": "SNS",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 8 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 33,33 m; 0/8 frame lỗi trong cửa sổ gần đứt; trung vị 13 track lỗi khác cùng frame; v1 khớp 0/8 và v2 khớp 0/8 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,15 lần, nhảy hướng lớn nhất 2,1 độ; tốc độ nhãn sau bù ego trung vị 7,06, lớn nhất 10,65 m/s. Ít điểm LiDAR và cả hai phiên bản đều khớp ít/không khớp, phù hợp giả thuyết quan sát yếu hơn là suy giảm riêng v2. Giả thuyết khác và phép kiểm: LBL lệch/thừa hộp vẫn có thể tạo số điểm thấp; kiểm xem có chùm điểm của vật nằm cạnh hộp và số điểm có hồi phục khi vật rõ hơn hay không."
+  },
+  {
+    "ep": "01-miss-L1389-46",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 6 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 14 m; 0/6 frame lỗi trong cửa sổ gần đứt; trung vị 12 track lỗi khác cùng frame; v1 khớp 0/6 và v2 khớp 0/6 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,23 lần, nhảy hướng lớn nhất 2,03 độ; tốc độ nhãn sau bù ego trung vị 2,82, lớn nhất 3,24 m/s. Hộp nhãn ở vùng gần/trung bình không có điểm hỗ trợ theo trung vị và v1 cũng không khớp; nghi nhãn thừa hoặc lệch hộp, chưa xác nhận vật vắng mặt. Giả thuyết khác và phép kiểm: SNS mất điểm hoặc che khuất hoàn toàn vẫn có thể xảy ra; kiểm vùng quanh hộp, frame trước/sau và điểm của các vật lân cận trước khi chọn xóa nhãn."
+  },
+  {
+    "ep": "04-miss-L1247-17",
+    "root_cause": "SNS",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 4 frame; điểm trong hộp nhãn trung vị 7, nhỏ nhất 5; khoảng cách trung vị 63,88 m; 0/4 frame lỗi trong cửa sổ gần đứt; trung vị 15 track lỗi khác cùng frame; v1 khớp 0/4 và v2 khớp 0/4 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,11 lần, nhảy hướng lớn nhất 8,55 độ; tốc độ nhãn sau bù ego trung vị 10,6, lớn nhất 11,54 m/s. Ít điểm LiDAR và cả hai phiên bản đều khớp ít/không khớp, phù hợp giả thuyết quan sát yếu hơn là suy giảm riêng v2. Giả thuyết khác và phép kiểm: LBL lệch/thừa hộp vẫn có thể tạo số điểm thấp; kiểm xem có chùm điểm của vật nằm cạnh hộp và số điểm có hồi phục khi vật rõ hơn hay không."
+  },
+  {
+    "ep": "01-miss-L1106-40",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 15 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 6,95 m; 0/15 frame lỗi trong cửa sổ gần đứt; trung vị 11 track lỗi khác cùng frame; v1 khớp 0/15 và v2 khớp 0/15 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,12 lần, nhảy hướng lớn nhất 2,39 độ; tốc độ nhãn sau bù ego trung vị 0,34, lớn nhất 11,43 m/s. Miss đi kèm bất thường hình dạng/hướng/chuyển động của nhãn và v1 cũng khớp ít; nghi vấn nhãn cần được kiểm trước. Giả thuyết khác và phép kiểm: SNS hoặc MDL ở cả hai phiên bản vẫn có thể xảy ra; so nhãn với chùm điểm và xem bất thường có nằm đúng frame miss hay chỉ ở frame lân cận."
+  },
+  {
+    "ep": "04-miss-L1233-15",
+    "root_cause": "SNS",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 7 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 61,5 m; 0/7 frame lỗi trong cửa sổ gần đứt; trung vị 13 track lỗi khác cùng frame; v1 khớp 0/7 và v2 khớp 0/7 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,17 lần, nhảy hướng lớn nhất 5,39 độ; tốc độ nhãn sau bù ego trung vị 11,46, lớn nhất 13,91 m/s. Ít điểm LiDAR và cả hai phiên bản đều khớp ít/không khớp, phù hợp giả thuyết quan sát yếu hơn là suy giảm riêng v2. Giả thuyết khác và phép kiểm: LBL lệch/thừa hộp vẫn có thể tạo số điểm thấp; kiểm xem có chùm điểm của vật nằm cạnh hộp và số điểm có hồi phục khi vật rõ hơn hay không."
+  },
+  {
+    "ep": "01-miss-L1326-41",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 5 frame; điểm trong hộp nhãn trung vị 0, nhỏ nhất 0; khoảng cách trung vị 22,13 m; 0/5 frame lỗi trong cửa sổ gần đứt; trung vị 10 track lỗi khác cùng frame; v1 khớp 0/5 và v2 khớp 0/5 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,7 lần, nhảy hướng lớn nhất 4,62 độ; tốc độ nhãn sau bù ego trung vị 3,96, lớn nhất 4,63 m/s. Miss đi kèm bất thường hình dạng/hướng/chuyển động của nhãn và v1 cũng khớp ít; nghi vấn nhãn cần được kiểm trước. Giả thuyết khác và phép kiểm: SNS hoặc MDL ở cả hai phiên bản vẫn có thể xảy ra; so nhãn với chùm điểm và xem bất thường có nằm đúng frame miss hay chỉ ở frame lân cận."
+  },
+  {
+    "ep": "05-miss-L1230-13",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 3 frame; điểm trong hộp nhãn trung vị 1035, nhỏ nhất 177; khoảng cách trung vị 8,19 m; 0/3 frame lỗi trong cửa sổ gần đứt; trung vị 9 track lỗi khác cùng frame; v1 khớp 2/3 và v2 khớp 0/3 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,21 lần, nhảy hướng lớn nhất 177,78 độ; tốc độ nhãn sau bù ego trung vị 0,46, lớn nhất 1,99 m/s. Miss có hỗ trợ LiDAR nhưng phép đo số chưa đủ chứng minh nhãn sai hoặc lỗi đồng bộ; giữ MDL tạm. Giả thuyết khác và phép kiểm: LBL và PRC vẫn còn khả năng; kiểm chùm điểm, nhãn, v1/v2 và cụm track cùng thời điểm để phân biệt."
+  },
+  {
+    "ep": "02-miss-L1132-18",
+    "root_cause": "LBL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: miss ở 4 frame; điểm trong hộp nhãn trung vị 7, nhỏ nhất 2; khoảng cách trung vị 61,88 m; 0/4 frame lỗi trong cửa sổ gần đứt; trung vị 2,5 track lỗi khác cùng frame; v1 khớp 0/4 và v2 khớp 0/4 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,1 lần, nhảy hướng lớn nhất 178,53 độ; tốc độ nhãn sau bù ego trung vị 0,36, lớn nhất 2,14 m/s. Miss đi kèm bất thường hình dạng/hướng/chuyển động của nhãn và v1 cũng khớp ít; nghi vấn nhãn cần được kiểm trước. Giả thuyết khác và phép kiểm: SNS hoặc MDL ở cả hai phiên bản vẫn có thể xảy ra; so nhãn với chùm điểm và xem bất thường có nằm đúng frame miss hay chỉ ở frame lân cận."
+  },
+  {
+    "ep": "03-fp-P20138-22",
+    "root_cause": "PRC",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: fp ở 3 frame; điểm trong hộp dự đoán v2 trung vị 111, nhỏ nhất 23; khoảng cách trung vị 40,23 m; 1/3 frame lỗi trong cửa sổ gần đứt; trung vị 51 track lỗi khác cùng frame; dự đoán v1 có BEV IoU ≥0,3 với v2 ở 3/3 frame; IoU tốt nhất trung vị 1. Lỗi nằm trong một cụm nhiều track cùng thời điểm có giao cửa sổ khoảng đứt; v1 cũng có nhiều track lỗi ở các frame này. Giả thuyết khác và phép kiểm: LBL hoặc MDL đồng thời vẫn có thể xảy ra; so tỉ lệ lỗi, độ lệch hộp–điểm và timestamp trước/sau cửa sổ đứt trên nhiều track, không suy PRC chỉ từ cờ near_gap."
+  }
+]
