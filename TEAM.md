@@ -12,11 +12,11 @@
 
 | STT | Thành viên | MSSV | Vai trò |
 |---|---|---|---|
-| 1 | Nguyễn Tấn Dũng | 2A202603031 | Leader |
-| 2 | Quang | 2A202603146 | Thành viên |
-| 3 | Trại | 2A202603176 | Thành viên |
-| 4 | Hoàng Thu Hương | 2A202603143 | Thành viên |
-| 5 | Hùng | 2A202603147 | Thành viên |
+| 1 | Nguyễn Tấn Dũng | 2A202603031 | P5 - Leader, điều phối, checkpoint, Git và tag |
+| 2 | Quang | 2A202603146 | P1 - Trưởng đánh giá, Metrics và Slices |
+| 3 | Trại | 2A202603176 | P2 - Trưởng phân loại nguyên nhân gốc |
+| 4 | Hoàng Thu Hương | 2A202603143 | P3 - Trưởng sửa nhãn và kiểm soát fixes.csv |
+| 5 | Hùng | 2A202603147 | P4 - Trưởng báo cáo, quyết định và slide |
 
 ## 3. Quy định làm việc
 
@@ -33,4 +33,5 @@
 - Đã thống nhất mã nhóm: N01.
 - Đã xác định danh sách thành viên.
 - Đang chờ coach cung cấp student_pack.
+
 
