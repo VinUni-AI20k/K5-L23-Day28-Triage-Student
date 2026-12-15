@@ -1,0 +1,42 @@
+[
+  {
+    "ep": "04-id-P20164-23",
+    "root_cause": "MDL",
+    "evidence": "Bản v2 đang bám xe L1289 ở f21–22 thì đến f23 nhảy sang bám nhầm xe L1287 dù xe ở rất gần (18,5 m) và có tới 558 điểm LiDAR; bản v1 tách bạch 2 xe này hoàn toàn không lỗi."
+  },
+  {
+    "ep": "02-yaw-L1251-24",
+    "root_cause": "MDL",
+    "evidence": "Người đi bộ L1251 ở rất gần (8,2–13,7 m, 109–235 điểm LiDAR) và giữ hướng ổn định quanh 90–95°, bản v1 đoán lệch chưa tới 1,4° nhưng bản v2 lại quay ngược đầu khoảng 179° ở f24–25."
+  },
+  {
+    "ep": "01-id-L1339-43",
+    "root_cause": "LBL",
+    "evidence": "Lỗi vẽ trùng 2 hộp nhãn trên cùng 1 xe ở f41–43: L1339 (class 2) và L1350 (class 1) chồng khít lên nhau (lệch tâm ≤ 0,2 m, cùng chứa 125–126 điểm LiDAR), khiến cả v1 và v2 đều bị đổi ID giống hệt nhau ở f43–44."
+  },
+  {
+    "ep": "01-id-L1103-5",
+    "root_cause": "MDL",
+    "evidence": "Người đi bộ L1103 đi khá gần (14,5–29,4 m) và có đủ 43–88 điểm LiDAR nhưng v2 bỏ sót 3 frame liền (f2–f4), đến f5 mới bắt lại và cấp ID mới (P20036 đổi sang P20056), trong khi bản v1 vẫn bám liên tục bằng một ID duy nhất từ f0 đến f5."
+  },
+  {
+    "ep": "01-id-P20271-54",
+    "root_cause": "LBL",
+    "evidence": "Lỗi vẽ trùng 2 hộp nhãn L1385 và L1404 đè khít lên cùng 1 xe từ f50–55 (lệch ≤ 0,1 m, cùng 156–161 điểm), sang f56 nhãn L1385 lại nhảy ngang 3,2 m; cả v1 và v2 đều nhảy qua lại giữa 2 nhãn này."
+  },
+  {
+    "ep": "02-id-P20021-6",
+    "root_cause": "MDL",
+    "evidence": "Bản v2 đang bám xe máy L1120 (hướng -94°) ở f3–5 thì sang f6 nhảy ID sang bám nhầm xe máy L1139 đang chạy vuông góc (hướng -1,7°, 44 điểm LiDAR, cách 35,3 m); bản v1 tách 2 xe này hoàn toàn chuẩn."
+  },
+  {
+    "ep": "02-yaw-L1142-6",
+    "root_cause": "MDL",
+    "evidence": "Xe máy L1142 có nhãn ổn định (hướng 178–191°, dài 2,3 m, 37 điểm LiDAR ở f6); tại f6 bản v1 đoán hướng lệch chỉ 2,8° nhưng bản v2 lại bị lật ngược đầu 177,2°."
+  },
+  {
+    "ep": "05-id-L1423-33",
+    "root_cause": "LBL",
+    "evidence": "Người gán nhãn tráo ID 2 xe ở 2 làn cạnh nhau đúng tại f33: từ f30–32 xe L1423 chạy làn x ≈ -8 m và L1427 chạy làn x ≈ -4 m, sang f33 hai nhãn đổi vị trí ngang gần 4 m cho nhau, khiến cả v1 và v2 đều bị đổi ID tại f33."
+  }
+]
