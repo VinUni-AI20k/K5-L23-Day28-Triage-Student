@@ -1,5 +1,45 @@
 [
   {
+    "ep": "05-id-P20369-40",
+    "root_cause": "LBL",
+    "evidence": "Tại f=39-40, nhãn L1490 (dài 2 frame, cls=2, 505 điểm) trùng vị trí với track L1471 (f=36-50, cls=1, 387 điểm); cả v2 (P20369, score=0.99, IoU=0.895, d=23.1m) và v1 (P20371) đều theo dõi liên tục cùng 1 xe mà không đổi ID."
+  },
+  {
+    "ep": "03-id-L1127-18",
+    "root_cause": "MDL",
+    "evidence": "Tại f=18 (d=9.6m, 590 điểm LiDAR, không gần khoảng đứt [5,21]), nhãn L1127 (cls=4, 16 frame) ổn định kích thước (2.30x0.82x1.61m) nhưng v2 đổi ID P20038->P20066 (score=0.93, IoU=0.863); v1 giữ nguyên ID P20038 xuyên suốt f=15-20."
+  },
+  {
+    "ep": "03-id-L1261-49",
+    "root_cause": "SNS",
+    "evidence": "Track L1261 (cls=1, d=14.8m) mất hoàn toàn điểm LiDAR trong 7 frame liên tiếp f=44-50 (0 điểm sau khi có 3839 điểm ở f=43, tới f=51 mới có lại 701 điểm); cả v1 (P20136->P20241) và v2 (P20133->P20238) đều miss f=44-48,50 và đổi ID giống hệt nhau khi vật xuất hiện lại."
+  },
+  {
+    "ep": "03-size-L1363-50",
+    "root_cause": "MDL",
+    "evidence": "Trong 9 frame (f=50-57,59), xe lớn cls=3 (L1363) có trung vị 798.5 điểm LiDAR (đỉnh 4502 điểm ở 17.1m), nhãn dài ổn định 11.68-12.66m và v1 dự đoán khớp 11.99-12.66m, nhưng v2 co chiều dài xuống còn 7.43-7.85m (nhỏ hơn ~1.6 lần)."
+  },
+  {
+    "ep": "04-size-L1172-4",
+    "root_cause": "MDL",
+    "evidence": "Ở f=4-6 (cls=3, trung vị 157 điểm LiDAR, min 92 điểm, d=42.7-69.8m), nhãn dài 10.01-12.25m và v1 dự đoán khớp 9.84-12.66m dù gần khoảng đứt [4,7], nhưng v2 co chiều dài xuống 6.10-7.85m (nhỏ hơn ~1.6 lần, cùng lỗi hệ thống với 03-size-L1363-50)."
+  },
+  {
+    "ep": "05-id-P20327-33",
+    "root_cause": "LBL",
+    "evidence": "Tại f=33 (d=62.7m, 61 điểm LiDAR), xuất hiện nhãn trùng đơn lẻ L1459 (chỉ dài 1 frame, cls=1) chồng lên track L1447 (f=31-35, cls=2); cả v2 (P20327, score=0.86) và v1 (P20329) đều giữ nguyên 1 ID liên tục qua f=31,33,34,35."
+  },
+  {
+    "ep": "05-id-L1186-16",
+    "root_cause": "MDL",
+    "evidence": "Tại f=16 (d=33.9m, 100 điểm LiDAR, không gần khoảng đứt [3,20,26,29,36]), nhãn L1186 (cls=1, 13 frame) ổn định 4.45x1.84x1.42m và không bị miss, nhưng v2 đổi ID P20081->P20038 (score=0.95, IoU=0.753); v1 giữ liên tục ID P20081 suốt f=13-19."
+  },
+  {
+    "ep": "02-id-L1120-6",
+    "root_cause": "MDL",
+    "evidence": "Tại f=6 (d=30.8m, 50 điểm LiDAR, không gần khoảng đứt [28,49,52]), nhãn L1120 (cls=4, 14 frame) được phát hiện liên tục không miss nhưng v2 đổi ID P20021->P20042 (score=0.74, IoU=0.738); v1 giữ nguyên ID P20021 xuyên suốt f=3-9."
+  },
+  {
     "ep": "04-id-P20164-23",
     "root_cause": "MDL",
     "evidence": "Bản v2 đang bám xe L1289 ở f21–22 thì đến f23 nhảy sang bám nhầm xe L1287 dù xe ở rất gần (18,5 m) và có tới 558 điểm LiDAR; bản v1 tách bạch 2 xe này hoàn toàn không lỗi."
