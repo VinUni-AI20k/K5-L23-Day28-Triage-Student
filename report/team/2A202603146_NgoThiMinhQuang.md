@@ -11,9 +11,7 @@
 
 **T3 — Cắt lát và phân tích theo thời gian.** So sánh recall theo dải khoảng cách, class 1–5, số điểm LiDAR, phần đầu–giữa–cuối sequence và vùng ±2 frame quanh khoảng đứt. Mỗi lát có tử số/mẫu số cho cả hai phiên bản. Phân tích các frame có nhiều track cùng bị bỏ sót; tính recall có trọng số theo class và chuẩn bị số tổng hợp cho báo cáo nhóm, Slide 2–3. Kết quả lưu tại [ket-qua/slices.md](../../ket-qua/slices.md).
 
-**T4 — Phần phân loại cá nhân.** Phân loại 8 episode vị trí 9–16 của mẫu N01, đối chiếu cùng hộp nhãn/frame giữa v1 và v2 để kiểm lại bằng chứng. Bản xuất cuối gồm 7 MDL và 1 PRC, lưu riêng để hợp nhất qua kênh nội bộ. Mẫu chung được đối chiếu đủ 40/40 mục giữa CLI và dữ liệu giao diện tại [ket-qua/sample40.json](../../ket-qua/sample40.json).
-
-Phần Metrics/Slices, mã tính toán và kiểm thử được đưa lên nhánh Quang và đã merge vào main qua [PR #1](https://github.com/dt2576/K5-L23-Day28-NguyenTanDung-2A202603031-Triage-Student/pull/1).
+**T4 — Phần phân loại cá nhân.** Phân loại 8 episode vị trí 9–16 của mẫu N01, đối chiếu cùng hộp nhãn/frame giữa v1 và v2 để kiểm lại bằng chứng. Kết quả gồm 7 MDL và 1 PRC. Mẫu chung được đối chiếu đủ 40/40 mục giữa CLI và dữ liệu giao diện tại [ket-qua/sample40.json](../../ket-qua/sample40.json).
 
 ## Kiểm chứng và điều đã học
 
