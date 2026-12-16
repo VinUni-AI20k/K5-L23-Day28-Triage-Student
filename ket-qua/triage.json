@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "04-id-P20072-16",
+    "root_cause": "LBL",
+    "evidence": "Bản nháp, tạm chọn LBL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 11 episode khác cùng khoảng frame. Số điểm support trung vị 12.0; nhỏ nhất 12. Khoảng cách trung vị 42.96 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.708. Track dự đoán liên quan 2 ID nhãn; cần kiểm khả năng ID nhãn thay đổi và khả năng ghép nhầm. Trong cửa sổ 3 frame, lần khớp trước ở frame 15 là ID 1190; tại frame 16 là ID 1226. Giả thuyết khác: mô hình dự đoán sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn. Đối chiếu độc lập hai lần ghép v1: ở frame 15 và 16, v1 ghép hai ID dự đoán khác nhau với hai hộp nhãn liên quan. Kết quả ghép không chứng minh bản thân nhãn là đúng."
+  },
+  {
+    "ep": "05-cls-L1199-8",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 4 frame lỗi và 22 episode khác cùng khoảng frame. Số điểm support trung vị 465.5; nhỏ nhất 35. Khoảng cách trung vị 24.76 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.797. Chiều dài nhãn 4.42 m, dự đoán 4.47 m. Mức nhảy diện tích nhãn trong cửa sổ đo 0.49 m². Class nhãn 2, dự đoán 1. Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 4/4, v2 khớp 4/4. Cùng loại lỗi cls trên track nhãn và frame đó: v1 có 4/4 frame lỗi, v2 có 4/4. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: so class nhãn và dự đoán với hình dạng vật và các frame lân cận. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "01-cls-L1385-50",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 5 frame lỗi và 34 episode khác cùng khoảng frame. Số điểm support trung vị 157.5; nhỏ nhất 154. Khoảng cách trung vị 34.12 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.804. Chiều dài nhãn 3.87 m, dự đoán 3.91 m. Mức nhảy diện tích nhãn trong cửa sổ đo 0.53 m². Class nhãn 1, dự đoán 2. Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 5/5, v2 khớp 5/5. Cùng loại lỗi cls trên track nhãn và frame đó: v1 có 5/5 frame lỗi, v2 có 5/5. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: so class nhãn và dự đoán với hình dạng vật và các frame lân cận. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "03-id-P20230-47",
+    "root_cause": "LBL",
+    "evidence": "Bản nháp, tạm chọn LBL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 16 episode khác cùng khoảng frame. Số điểm support trung vị 24.0; nhỏ nhất 24. Khoảng cách trung vị 32.09 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.891. Track dự đoán liên quan 2 ID nhãn; cần kiểm khả năng ID nhãn thay đổi và khả năng ghép nhầm. Trong cửa sổ 3 frame, lần khớp trước ở frame 46 là ID 1353; tại frame 47 là ID 1346. Giả thuyết khác: mô hình dự đoán sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn. Đối chiếu độc lập hai lần ghép v1: ở frame 46 và 47, v1 ghép hai ID dự đoán khác nhau với hai hộp nhãn liên quan. Kết quả ghép không chứng minh bản thân nhãn là đúng."
+  },
+  {
+    "ep": "04-cls-L1268-20",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 4 frame lỗi và 67 episode khác cùng khoảng frame. Số điểm support trung vị 147.0; nhỏ nhất 92. Khoảng cách trung vị 27.02 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.841. Chiều dài nhãn 4.3 m, dự đoán 4.3 m. Mức nhảy diện tích nhãn trong cửa sổ đo 1.39 m². Class nhãn 1, dự đoán 2. Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 4/4, v2 khớp 4/4. Cùng loại lỗi cls trên track nhãn và frame đó: v1 có 0/4 frame lỗi, v2 có 4/4. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: so class nhãn và dự đoán với hình dạng vật và các frame lân cận. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "05-id-L1117-3",
+    "root_cause": "PRC",
+    "evidence": "Bản nháp, tạm chọn PRC; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 5 episode khác cùng khoảng frame. Số điểm support trung vị 11.0; nhỏ nhất 11. Khoảng cách trung vị 38.87 m. Có gần khoảng đứt. IoU khớp trung bình 0.513. Mức nhảy diện tích nhãn trong cửa sổ đo 1.36 m². Cờ gần khoảng đứt là True và có 5 episode cùng khoảng; đây là dấu hiệu cần kiểm quy trình, chưa phải bằng chứng nhân quả. Trong cửa sổ 3 frame, lần khớp trước ở frame 1 là ID 20014; tại frame 3 là ID 20041. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi id trên track nhãn và frame đó: v1 có 1/1 frame lỗi, v2 có 1/1. Giả thuyết khác: mô hình, nhãn hoặc cảm biến là nguyên nhân. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "02-size-L1140-4",
+    "root_cause": "LBL",
+    "evidence": "Bản nháp, tạm chọn LBL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 9 frame lỗi và 45 episode khác cùng khoảng frame. Số điểm support trung vị 582.5; nhỏ nhất 60. Khoảng cách trung vị 38.31 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.565. Chiều dài nhãn 11.99 m, dự đoán 7.33 m. Mức nhảy diện tích nhãn trong cửa sổ đo 8.4 m². Class nhãn 3, dự đoán 3. Chênh lệch kích thước và mức nhảy của nhãn gợi ý cần kiểm chất lượng nhãn; cũng có thể do dự đoán sai. Trên cùng hộp nhãn và frame, v1 khớp 9/9, v2 khớp 9/9. Cùng loại lỗi size trên track nhãn và frame đó: v1 có 0/9 frame lỗi, v2 có 9/9. Giả thuyết khác: mô hình dự đoán sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: so kích thước hai hộp với LiDAR và các frame lân cận. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "01-id-P20122-26",
+    "root_cause": "LBL",
+    "evidence": "Bản nháp, tạm chọn LBL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 11 episode khác cùng khoảng frame. Số điểm support trung vị 78.0; nhỏ nhất 78. Khoảng cách trung vị 35.92 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.81. Track dự đoán liên quan 2 ID nhãn; cần kiểm khả năng ID nhãn thay đổi và khả năng ghép nhầm. Trong cửa sổ 3 frame, lần khớp trước ở frame 25 là ID 1228; tại frame 26 là ID 1106. Giả thuyết khác: mô hình dự đoán sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn. Đối chiếu độc lập hai lần ghép v1: ở frame 25 và 26, v1 ghép hai ID dự đoán khác nhau với hai hộp nhãn liên quan. Kết quả ghép không chứng minh bản thân nhãn là đúng."
+  },
+  {
+    "ep": "05-size-L1145-3",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 5 episode khác cùng khoảng frame. Số điểm support trung vị 32.0; nhỏ nhất 32. Khoảng cách trung vị 58.15 m. Có gần khoảng đứt. IoU khớp trung bình 0.496. Chiều dài nhãn 9.9 m, dự đoán 6.26 m. Mức nhảy diện tích nhãn trong cửa sổ đo 0.0 m². Class nhãn 3, dự đoán 3. Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi size trên track nhãn và frame đó: v1 có 0/1 frame lỗi, v2 có 1/1. Nguồn hiển thị BEV có 0 điểm chiếu 2D trong hộp ở frame đầu, support báo 32 điểm; hai phép đo khác nguồn/định nghĩa và cần kiểm lại. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: so kích thước hai hộp với LiDAR và các frame lân cận. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "02-id-P20092-22",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp dự đoán v2 trung vị 52, nhỏ nhất 52; khoảng cách trung vị 38,64 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 3 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,09 lần, nhảy hướng lớn nhất 1,61 độ; tốc độ nhãn sau bù ego trung vị 9,69, lớn nhất 9,89 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau; hai track nhãn ở hai phía có 12 frame chung trong toàn sequence. V2 dùng một pred ID khớp sang ID nhãn khác, còn v1 phân biệt bằng hai pred ID ở hai lần tương ứng; nghi v2 gộp/chuyển định danh. Giả thuyết khác và phép kiểm: LBL đổi nhãn hoặc tương tác khi che khuất vẫn có thể xảy ra; kiểm hai ID nhãn có thực sự là hai vật và xem đường đi của từng vật quanh lần đổi. Đối chiếu độc lập với bản nháp Quang: Hai track nhãn liên quan cùng tồn tại trong 12 frame của sequence. Đây là dấu hiệu cần kiểm khả năng v2 chuyển ID giữa hai vật; vẫn cần xem LiDAR và đường đi để xác định liệu hai nhãn có thực sự tương ứng hai vật. Mã MDL vẫn là tạm thời; LBL là giả thuyết cạnh tranh. Các số liệu còn lại trong đoạn trước chưa được kiểm lại độc lập. Đối chiếu độc lập hai lần ghép v1: ở frame 21 và 22, v1 ghép hai ID dự đoán khác nhau với hai hộp nhãn liên quan. Kết quả ghép không chứng minh bản thân nhãn là đúng."
+  },
+  {
+    "ep": "03-id-L1261-49",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 14 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 14.82 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.945. Mức nhảy diện tích nhãn trong cửa sổ đo 0.04 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi id trên track nhãn và frame đó: v1 có 1/1 frame lỗi, v2 có 1/1. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "04-id-P20108-16",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: id ở 1 frame; điểm trong hộp dự đoán v2 trung vị 81, nhỏ nhất 81; khoảng cách trung vị 37,79 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 9 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,06 lần, nhảy hướng lớn nhất 2,17 độ; tốc độ nhãn sau bù ego trung vị 3,39, lớn nhất 6,27 m/s; hai hộp nhãn ở hai lần qua ranh giới khớp với hai pred ID v1 khác nhau; hai track nhãn ở hai phía có 12 frame chung trong toàn sequence. V2 dùng một pred ID khớp sang ID nhãn khác, còn v1 phân biệt bằng hai pred ID ở hai lần tương ứng; nghi v2 gộp/chuyển định danh. Giả thuyết khác và phép kiểm: LBL đổi nhãn hoặc tương tác khi che khuất vẫn có thể xảy ra; kiểm hai ID nhãn có thực sự là hai vật và xem đường đi của từng vật quanh lần đổi. Đối chiếu độc lập với bản nháp Quang: Hai track nhãn liên quan cùng tồn tại trong 12 frame của sequence. Đây là dấu hiệu cần kiểm khả năng v2 chuyển ID giữa hai vật; vẫn cần xem LiDAR và đường đi để xác định liệu hai nhãn có thực sự tương ứng hai vật. Mã MDL vẫn là tạm thời; LBL là giả thuyết cạnh tranh. Các số liệu còn lại trong đoạn trước chưa được kiểm lại độc lập. Đối chiếu độc lập hai lần ghép v1: ở frame 15 và 16, v1 ghép hai ID dự đoán khác nhau với hai hộp nhãn liên quan. Kết quả ghép không chứng minh bản thân nhãn là đúng."
+  },
+  {
+    "ep": "01-id-P20271-54",
+    "root_cause": "LBL",
+    "evidence": "Bản nháp, tạm chọn LBL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 3 frame lỗi và 29 episode khác cùng khoảng frame. Số điểm support trung vị 135.0; nhỏ nhất 13. Khoảng cách trung vị 34.02 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.818. Track dự đoán liên quan 2 ID nhãn; cần kiểm khả năng ID nhãn thay đổi và khả năng ghép nhầm. Trong cửa sổ 3 frame, lần khớp trước ở frame 53 là ID 1404; tại frame 54 là ID 1385. Giả thuyết khác: mô hình dự đoán sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn. Đối chiếu độc lập hai lần ghép v1: ở frame 53 và 54, v1 ghép cùng một ID dự đoán với hai hộp nhãn liên quan. Kết quả ghép không chứng minh bản thân nhãn là đúng."
+  },
+  {
+    "ep": "04-id-L1337-32",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 5 episode khác cùng khoảng frame. Số điểm support trung vị 28.0; nhỏ nhất 28. Khoảng cách trung vị 46.1 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.949. Mức nhảy diện tích nhãn trong cửa sổ đo 0.65 m². Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi id trên track nhãn và frame đó: v1 có 0/1 frame lỗi, v2 có 1/1. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "05-size-L1415-29",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: size ở 1 frame; điểm trong hộp nhãn trung vị 86, nhỏ nhất 86; khoảng cách trung vị 44,91 m; 1/1 frame lỗi trong cửa sổ gần đứt; trung vị 2 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1 lần, nhảy hướng lớn nhất 0 độ; trung vị tỉ lệ kích thước lớn nhất theo hai chiều: v1/nhãn 1,07, v2/nhãn 1,57, v1/v2 1,61 lần. Kích thước v1 gần nhãn hơn rõ rệt trong khi v2 lệch vượt ngưỡng episode; ủng hộ lỗi ước lượng kích thước v2. Giả thuyết khác và phép kiểm: LBL sai kích thước hoặc nhãn nhảy vẫn cần kiểm; đo biên chùm điểm qua nhiều frame và chiều dài/rộng/cao, không ép nhãn khớp v1 hay v2. Đối chiếu độc lập với bản nháp Quang: Tỷ lệ chênh kích thước lớn nhất giữa dự đoán và nhãn ở frame lỗi là 1,07 lần với v1 và 1,57 lần với v2. Điều này hỗ trợ xét lỗi v2, nhưng không xác nhận nhãn đúng; cần đối chiếu LiDAR. Mã MDL vẫn là tạm thời; LBL là giả thuyết cạnh tranh. Các số liệu còn lại trong đoạn trước chưa được kiểm lại độc lập."
+  },
+  {
+    "ep": "05-size-L1187-7",
+    "root_cause": "MDL",
+    "evidence": "Phân loại TẠM từ phép đo số, CHƯA kiểm trực quan: size ở 1 frame; điểm trong hộp nhãn trung vị 26, nhỏ nhất 26; khoảng cách trung vị 68,27 m; 0/1 frame lỗi trong cửa sổ gần đứt; trung vị 7 track lỗi khác cùng frame; v1 khớp 1/1 và v2 khớp 1/1 hộp nhãn liên quan ở các frame lỗi; trong cửa sổ ±2 frame quanh episode, tỉ lệ bước nhảy l/w/h lớn nhất 1,69 lần, nhảy hướng lớn nhất 1,32 độ; tốc độ nhãn sau bù ego trung vị 10,92, lớn nhất 11,68 m/s; trung vị tỉ lệ kích thước lớn nhất theo hai chiều: v1/nhãn 1,03, v2/nhãn 1,56, v1/v2 1,61 lần. Kích thước v1 gần nhãn hơn rõ rệt trong khi v2 lệch vượt ngưỡng episode; ủng hộ lỗi ước lượng kích thước v2. Giả thuyết khác và phép kiểm: LBL sai kích thước hoặc nhãn nhảy vẫn cần kiểm; đo biên chùm điểm qua nhiều frame và chiều dài/rộng/cao, không ép nhãn khớp v1 hay v2. Đối chiếu độc lập với bản nháp Quang: Tỷ lệ chênh kích thước lớn nhất giữa dự đoán và nhãn ở frame lỗi là 1,03 lần với v1 và 1,56 lần với v2. Điều này hỗ trợ xét lỗi v2, nhưng nhãn cũng thay đổi kích thước; cần đối chiếu LiDAR. Mã MDL vẫn là tạm thời; LBL là giả thuyết cạnh tranh. Các số liệu còn lại trong đoạn trước chưa được kiểm lại độc lập."
+  },
+  {
+    "ep": "03-id-L1131-8",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 8 episode khác cùng khoảng frame. Số điểm support trung vị 1598.0; nhỏ nhất 1598. Khoảng cách trung vị 6.75 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.922. Mức nhảy diện tích nhãn trong cửa sổ đo 0.73 m². Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trong cửa sổ 3 frame, lần khớp trước ở frame 7 là ID 20028; tại frame 8 là ID 20027. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi id trên track nhãn và frame đó: v1 có 0/1 frame lỗi, v2 có 1/1. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "01-id-L1103-5",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 5 episode khác cùng khoảng frame. Số điểm support trung vị 23.0; nhỏ nhất 23. Khoảng cách trung vị 41.6 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.643. Mức nhảy diện tích nhãn trong cửa sổ đo 0.09 m². Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi id trên track nhãn và frame đó: v1 có 0/1 frame lỗi, v2 có 1/1. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "03-id-L1329-47",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 16 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 22.21 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.948. Mức nhảy diện tích nhãn trong cửa sổ đo 0.29 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi id trên track nhãn và frame đó: v1 có 1/1 frame lỗi, v2 có 1/1. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "02-id-L1221-24",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 3 episode khác cùng khoảng frame. Số điểm support trung vị 24.0; nhỏ nhất 24. Khoảng cách trung vị 36.88 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.742. Mức nhảy diện tích nhãn trong cửa sổ đo 0.09 m². Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi id trên track nhãn và frame đó: v1 có 0/1 frame lỗi, v2 có 1/1. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "03-id-L1329-51",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 7 episode khác cùng khoảng frame. Số điểm support trung vị 78.0; nhỏ nhất 78. Khoảng cách trung vị 22.23 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.907. Mức nhảy diện tích nhãn trong cửa sổ đo 0.47 m². Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi id trên track nhãn và frame đó: v1 có 1/1 frame lỗi, v2 có 1/1. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "03-cls-L1112-7",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 5 episode khác cùng khoảng frame. Số điểm support trung vị 1038.0; nhỏ nhất 1038. Khoảng cách trung vị 12.76 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.931. Chiều dài nhãn 4.31 m, dự đoán 4.37 m. Mức nhảy diện tích nhãn trong cửa sổ đo 1.08 m². Class nhãn 1, dự đoán 2. Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi cls trên track nhãn và frame đó: v1 có 1/1 frame lỗi, v2 có 1/1. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: so class nhãn và dự đoán với hình dạng vật và các frame lân cận. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "04-id-P20162-23",
+    "root_cause": "LBL",
+    "evidence": "Bản nháp, tạm chọn LBL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 40 episode khác cùng khoảng frame. Số điểm support trung vị 286.0; nhỏ nhất 286. Khoảng cách trung vị 19.08 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.749. Track dự đoán liên quan 2 ID nhãn; cần kiểm khả năng ID nhãn thay đổi và khả năng ghép nhầm. Trong cửa sổ 3 frame, lần khớp trước ở frame 22 là ID 1287; tại frame 23 là ID 1289. Giả thuyết khác: mô hình dự đoán sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn. Đối chiếu độc lập hai lần ghép v1: ở frame 22 và 23, v1 ghép hai ID dự đoán khác nhau với hai hộp nhãn liên quan. Kết quả ghép không chứng minh bản thân nhãn là đúng."
+  },
+  {
+    "ep": "01-id-L1114-18",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 1 frame lỗi và 5 episode khác cùng khoảng frame. Số điểm support trung vị 58.0; nhỏ nhất 58. Khoảng cách trung vị 47.58 m. Không gần khoảng đứt theo cờ của công cụ. IoU khớp trung bình 0.834. Mức nhảy diện tích nhãn trong cửa sổ đo 0.79 m². Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trong cửa sổ 3 frame, lần khớp trước ở frame 15 là ID 20009; tại frame 18 là ID 20115. Trên cùng hộp nhãn và frame, v1 khớp 1/1, v2 khớp 1/1. Cùng loại lỗi id trên track nhãn và frame đó: v1 có 0/1 frame lỗi, v2 có 1/1. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm tính liên tục của các vật, nhãn và dự đoán trước và sau lần đổi ID. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "03-miss-L1337-39",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 14 frame lỗi và 50 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 32.67 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 0.43 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/14, v2 khớp 0/14. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 14/14 frame lỗi, v2 có 14/14. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "04-miss-L1370-42",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 4 frame lỗi và 8 episode khác cùng khoảng frame. Số điểm support trung vị 24.0; nhỏ nhất 17. Khoảng cách trung vị 68.41 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 1.7 m². Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 0/4, v2 khớp 0/4. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 4/4 frame lỗi, v2 có 4/4. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "04-fp-P20268-56",
+    "root_cause": "LBL",
+    "evidence": "Bản nháp, tạm chọn LBL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 4 frame lỗi và 9 episode khác cùng khoảng frame. Số điểm support trung vị 207.5; nhỏ nhất 20. Khoảng cách trung vị 25.27 m. Không gần khoảng đứt theo cờ của công cụ. Dự đoán chưa khớp nhãn gợi ý cần kiểm nhãn thiếu; đồng thời có thể chỉ là dự đoán thừa. Giả thuyết khác: mô hình dự đoán sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: xác nhận vật thật trong LiDAR và tính liên tục trước khi kết luận nhãn thiếu. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "04-miss-L1301-22",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 3 frame lỗi và 61 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 34.88 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 1.27 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/3, v2 khớp 0/3. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 3/3 frame lỗi, v2 có 3/3. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "04-miss-L1393-52",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 3 frame lỗi và 8 episode khác cùng khoảng frame. Số điểm support trung vị 90.0; nhỏ nhất 26. Khoảng cách trung vị 16.77 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 0.14 m². Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 3/3, v2 khớp 0/3. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 0/3 frame lỗi, v2 có 3/3. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "03-miss-L1262-38",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 12 frame lỗi và 46 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 9.41 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 0.77 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/12, v2 khớp 0/12. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 12/12 frame lỗi, v2 có 12/12. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "03-miss-L1183-17",
+    "root_cause": "PRC",
+    "evidence": "Bản nháp, tạm chọn PRC; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 4 frame lỗi và 24 episode khác cùng khoảng frame. Số điểm support trung vị 136.5; nhỏ nhất 50. Khoảng cách trung vị 14.63 m. Có gần khoảng đứt. Mức nhảy diện tích nhãn trong cửa sổ đo 0.0 m². Cờ gần khoảng đứt là True và có 24 episode cùng khoảng; đây là dấu hiệu cần kiểm quy trình, chưa phải bằng chứng nhân quả. Trên cùng hộp nhãn và frame, v1 khớp 4/4, v2 khớp 0/4. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 0/4 frame lỗi, v2 có 4/4. Giả thuyết khác: mô hình, nhãn hoặc cảm biến là nguyên nhân. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "01-miss-L1394-47",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 8 frame lỗi và 41 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 33.33 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 1.22 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/8, v2 khớp 0/8. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 8/8 frame lỗi, v2 có 8/8. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "01-miss-L1389-46",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 6 frame lỗi và 31 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 14.0 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 0.2 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/6, v2 khớp 0/6. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 6/6 frame lỗi, v2 có 6/6. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "04-miss-L1247-17",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 4 frame lỗi và 51 episode khác cùng khoảng frame. Số điểm support trung vị 7.0; nhỏ nhất 5. Khoảng cách trung vị 63.88 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 0.31 m². Điểm support trung vị 7.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/4, v2 khớp 0/4. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 4/4 frame lỗi, v2 có 4/4. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "01-miss-L1106-40",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 15 frame lỗi và 75 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 6.95 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 0.91 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/15, v2 khớp 0/15. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 15/15 frame lỗi, v2 có 15/15. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "04-miss-L1233-15",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 7 frame lỗi và 62 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 61.5 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 2.35 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/7, v2 khớp 0/7. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 7/7 frame lỗi, v2 có 7/7. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "01-miss-L1326-41",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 5 frame lỗi và 33 episode khác cùng khoảng frame. Số điểm support trung vị 0.0; nhỏ nhất 0. Khoảng cách trung vị 22.13 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 0.42 m². Điểm support trung vị 0.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/5, v2 khớp 0/5. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 5/5 frame lỗi, v2 có 5/5. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "05-miss-L1230-13",
+    "root_cause": "MDL",
+    "evidence": "Bản nháp, tạm chọn MDL; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 3 frame lỗi và 20 episode khác cùng khoảng frame. Số điểm support trung vị 1035.0; nhỏ nhất 177. Khoảng cách trung vị 8.19 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 1.39 m². Có bất đồng giữa hai phía nên tạm xét mô hình; riêng sự bất đồng chưa đủ phân biệt với nhãn sai hoặc thiếu thông tin. Trên cùng hộp nhãn và frame, v1 khớp 2/3, v2 khớp 0/3. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 1/3 frame lỗi, v2 có 3/3. Giả thuyết khác: nhãn sai, cảm biến thiếu thông tin hoặc ghép nhầm. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "02-miss-L1132-18",
+    "root_cause": "SNS",
+    "evidence": "Bản nháp, tạm chọn SNS; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 4 frame lỗi và 10 episode khác cùng khoảng frame. Số điểm support trung vị 7.0; nhỏ nhất 2. Khoảng cách trung vị 61.88 m. Không gần khoảng đứt theo cờ của công cụ. Mức nhảy diện tích nhãn trong cửa sổ đo 0.85 m². Điểm support trung vị 7.0 gợi ý cần kiểm khả năng thiếu thông tin cảm biến; riêng số này chưa chứng minh cảm biến là nguyên nhân. Trên cùng hộp nhãn và frame, v1 khớp 0/4, v2 khớp 0/4. Cùng loại lỗi miss trên track nhãn và frame đó: v1 có 4/4 frame lỗi, v2 có 4/4. Giả thuyết khác: mô hình, nhãn hoặc phép ghép sai. Phép kiểm tiếp theo: kiểm sự hiện diện của vật trong LiDAR và dự đoán của hai phiên bản. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  },
+  {
+    "ep": "03-fp-P20138-22",
+    "root_cause": "PRC",
+    "evidence": "Bản nháp, tạm chọn PRC; chưa xác minh nguyên nhân trực tiếp bằng BEV. Có 3 frame lỗi và 87 episode khác cùng khoảng frame. Số điểm support trung vị 111.0; nhỏ nhất 23. Khoảng cách trung vị 40.23 m. Có gần khoảng đứt. Cờ gần khoảng đứt là True và có 87 episode cùng khoảng; đây là dấu hiệu cần kiểm quy trình, chưa phải bằng chứng nhân quả. Giả thuyết khác: mô hình, nhãn hoặc cảm biến là nguyên nhân. Phép kiểm tiếp theo: xác nhận vật thật trong LiDAR và tính liên tục trước khi kết luận nhãn thiếu. Số liệu và phép khớp chưa đủ chứng minh mã nguyên nhân đã chọn."
+  }
+]
