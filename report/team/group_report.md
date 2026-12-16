@@ -10,12 +10,12 @@
 
 | Mã nguyên nhân tạm | Số episode | Mẫu số bản nháp |
 | --- | --- | --- |
-| MDL | 23 | 40 |
-| LBL | 10 | 40 |
-| SNS | 6 | 40 |
-| PRC | 1 | 40 |
+| MDL | 18 | 40 |
+| LBL | 7 | 40 |
+| SNS | 12 | 40 |
+| PRC | 3 | 40 |
 
-40 mã trên được đề xuất từ phép đo số/v1–v2; chưa được kiểm trực quan hoặc coach xác nhận. Có 24 mục mức hỗ trợ vừa và 16 mục mức thấp; đây không phải xác suất đúng. Mẫu ưu tiên loại lỗi, có thể chồng hộp/frame; chưa quy phần giảm recall theo các tỉ lệ nguyên nhân này.
+40 mã trên giữ theo bản tạm Khôi/P2 đã đưa vào main; chưa được kiểm BEV, phản biện hoặc coach xác nhận. Chưa đánh giá xác suất đúng cho các mã này. Mẫu ưu tiên loại lỗi, có thể chồng hộp/frame; chưa quy phần giảm recall theo các tỉ lệ nguyên nhân này.
 
 ## Căn cứ sửa nhãn
 

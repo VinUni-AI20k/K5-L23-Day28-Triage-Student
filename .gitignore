@@ -30,6 +30,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 .DS_Store
+/CONG_VIEC_RIFUJIN123.md
 
 # Public PandaSet CVAT captures for the README (no VinFast data)
 !/docs/images/cvat/sau-loai-loi-pandaset.png

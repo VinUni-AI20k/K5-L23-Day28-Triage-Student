@@ -4,7 +4,7 @@
 
 **Nhánh làm việc:** `2A202603056`. Đây là nhánh lưu tiến độ; chưa tạo các tag nộp `fixes-d28` hoặc `nop-d28`.
 
-**Trạng thái thực hiện mới nhất:** T2–T3 và mẫu T012 đã xong; đã tạo **bản triage tạm 40/40** trong `ket-qua/triage.json`, có số đo thực tế, lý do, giả thuyết khác và phép kiểm cho từng mục. HTML đã được cập nhật để tự nạp bản nháp T012 vào các mục trống khi tải trang, giữ mục đã lưu; đã kiểm trên Chrome headless cả mở mới, tải lại và đổi nhóm. **Các mã vẫn là đề xuất từ phép đo số, chưa kiểm trực quan/phản biện hoặc chấm đúng nguyên nhân.** Đã nhận `fixes.csv` và báo cáo P3 từ main sau PR #2; 30 thao tác qua bộ kiểm HTML, còn chờ nhóm/coach xác nhận mốc nộp và kết quả chất lượng nhãn.
+**Trạng thái thực hiện mới nhất:** T2–T3 và mẫu T012 đã xong; đã nhận **bản triage tạm 40/40 của Khôi/P2 trên main** trong `ket-qua/triage.json`, giữ đủ mã mẫu và bằng chứng có số; bản này thay bản nháp AI cũ khi hợp nhất PR #1. HTML đã được cập nhật để tự nạp bản nháp T012 vào các mục trống khi tải trang, giữ mục đã lưu; đã kiểm trên Chrome headless cả mở mới, tải lại và đổi nhóm. **Các mã vẫn là đề xuất từ phép đo số, chưa kiểm trực quan/phản biện hoặc chấm đúng nguyên nhân.** Đã nhận `fixes.csv` và báo cáo P3 từ main sau PR #2; 30 thao tác qua bộ kiểm HTML, còn chờ nhóm/coach xác nhận mốc nộp và kết quả chất lượng nhãn.
 
 | Hạng mục | Trạng thái đã kiểm | Bằng chứng / phần còn lại |
 | --- | --- | --- |
@@ -16,7 +16,7 @@
 | T2: tái lập | Hoàn thành tính toán và báo cáo | `ket-qua/metrics_repro.md`: 5683/6816 → 5438/6816; IDSW 49 → 94; số đếm khớp công bố, tỉ lệ khớp sau làm tròn |
 | T3: cắt lát/thời gian | Hoàn thành tính toán và báo cáo | `ket-qua/slices.md`: 18 dòng phân lát (17 có mẫu), thời gian từng sequence, khoảng đứt và cụm track miss |
 | T4: mẫu 40 | Đã tạo và kiểm bằng mã | `ket-qua/sample40.json`: T012, v2, IoU 0.3, đúng 40 mã/thứ tự của hàm HTML; 16 id, 14 miss, 4 cls, 4 size, 2 fp |
-| T4: nguyên nhân | Đã có bản nháp 40/40, chờ rà | MDL 23, LBL 10, SNS 6, PRC 1; 24 mục mức hỗ trợ vừa, 16 mục thấp; mọi mục ghi rõ tạm, không coi mức này là xác suất đúng |
+| T4: nguyên nhân | Đã có bản nháp 40/40, chờ rà | MDL 18, LBL 7, SNS 12, PRC 3; lấy bản Khôi/P2 trên main, chưa kiểm BEV hoặc phản biện nên chưa phải kết luận cuối |
 | T5: sửa nhãn | Đã nhận bản P3 từ main, kiểm định dạng đạt | `fixes.csv` có 30/30 thao tác hợp lệ theo đúng thứ tự bằng bộ kiểm HTML; căn cứ được P3 nêu trong báo cáo cá nhân. Chưa xác nhận tag nộp hoặc điểm coach |
 | T6: báo cáo/trọng số/quyết định | Đã có số liệu và tổng hợp triage tạm | Báo cáo đã thêm đếm mã tạm/mẫu số 40, giới hạn và cách kiểm gợi ý AI; còn xác minh nguyên nhân, rà căn cứ sửa với P3, slide, đóng góp cá nhân của các thành viên còn lại và quyết định cuối |
 | Git/LMS/coach | Chưa nộp, chưa xác minh bên ngoài | Chưa tạo tag nộp; chưa kiểm quyền coach, xác nhận thành viên, gửi tệp và nộp LMS |
@@ -26,12 +26,12 @@
 1. Bản nháp bổ sung những mục trống và lưu vào trình duyệt; các mục đã có nguyên nhân hoặc bằng chứng được giữ nguyên. Banner ở thẻ 3 cho biết số mục bổ sung và số mục giữ lại. Câu trả lời đang làm dở vẫn cần tự hoàn thiện nếu thiếu mã/số liệu.
 2. Nguồn bản nháp là `ket-qua/triage.json`; dữ liệu cho trình duyệt nằm trong `local/triage_draft.js`, được Git bỏ qua. Sau khi sửa JSON trên máy, chạy `.venv/bin/python local/sync_triage_browser.py` rồi tải lại trang; các mục đã lưu trong trình duyệt vẫn được bảo toàn.
 3. Nút **Nhập triage.json** vẫn dùng được; khi nhập thủ công, công cụ giữ mục cũ nếu xung đột và báo danh sách để rà. Các chức năng này đều đã được kiểm bằng mã.
-4. Cả 40 mã vẫn là đề xuất từ số đo, chưa phải kết luận đúng đã được xác nhận. Ưu tiên 16 mục mức hỗ trợ thấp ở `local/triage_review.md`, kiểm LiDAR/phản biện rồi xuất lại bản cuối.
+4. Cả 40 mã hiện theo bản Khôi/P2 trên main và vẫn là đề xuất chưa kiểm BEV/phản biện. Danh sách mức hỗ trợ trong `local/triage_review.md` thuộc bản nháp AI cũ, không dùng làm đánh giá cho bản mới; cần rà lại 40 mục trước khi xuất bản cuối.
 5. Với LBL đã xác minh LiDAR, làm T5 theo phần 6. Việc gửi coach, mốc nộp và tag chưa được xác nhận.
 
 Phép đo đã dùng: v1/v2 trên cùng hộp-frame, đối chiếu ID ở hai lần khớp, số điểm/khoảng cách, biến động kích thước/hướng/chuyển động sau bù ego, mức chồng hình học v1/v2 của fp và cụm lỗi quanh khoảng đứt. Không dùng nhãn chuẩn hoặc nguồn dữ liệu khác. Trọng số/ngưỡng mô tả trong helper là quy tắc lập giả thuyết, chưa được hiệu chỉnh bằng đáp án coach.
 
-Bằng chứng kiểm định dạng/nhập: `node local/check_triage_import.cjs`; kiểm trình duyệt thật: `.venv/bin/python local/check_auto_triage_browser.py` (đã chạy đạt bằng Chrome headless). Mã đo/sinh bản nháp: `local/draft_triage.py`, `local/build_triage_draft.py`; các helper và hồ sơ rà giữ trong `local/`, được Git bỏ qua. File xuất theo đúng schema của UI; độ đúng mã nguyên nhân chưa được xác nhận. Giữ ảnh và dữ liệu từng hộp trong phạm vi được lớp duyệt theo `RULES.md`.
+Bằng chứng kiểm định dạng/nhập: `node local/check_triage_import.cjs`; kiểm trình duyệt thật: `.venv/bin/python local/check_auto_triage_browser.py` (đã chạy đạt bằng Chrome headless). Mã đo/sinh bản nháp: `local/draft_triage.py`, `local/build_triage_draft.py`; các helper và hồ sơ rà giữ trong `local/`, được Git bỏ qua; bộ sinh nháp cũ không được dùng để ghi đè bản triage của Khôi trên main. File xuất theo đúng schema của UI; độ đúng mã nguyên nhân chưa được xác nhận. Giữ ảnh và dữ liệu từng hộp trong phạm vi được lớp duyệt theo `RULES.md`.
 
 ## 0. Chốt mục tiêu, người phụ trách và mốc giờ
 
@@ -308,10 +308,10 @@ python -m evalkit --episodes sequence_01 --v1
 ```
 
 - [ ] Thay `sequence_01` bằng sequence của episode đang xét. Nếu thiếu chỉ số trên CLI, xem trường bằng chứng trong giao diện hoặc dùng API; không suy đoán số.
-- [x] Đã chọn một mã tạm hợp lệ cho mỗi mục: MDL 23, LBL 10, SNS 6, PRC 1. Chưa coi đây là nguyên nhân đã xác minh.
+- [x] Đã chọn một mã tạm hợp lệ cho mỗi mục: MDL 18, LBL 7, SNS 12, PRC 3. Chưa coi đây là nguyên nhân đã xác minh.
 - [x] Đã viết evidence cho đủ 40 mục, có số đo theo episode, lập luận, nguyên nhân còn có thể xảy ra và phép kiểm tiếp; mỗi câu ghi rõ chưa kiểm trực quan.
 - [ ] Nếu dùng nút **Chèn số liệu**, biên tập lại thành lập luận; số đo tự chèn chưa phải kết luận.
-- [x] Đã ghi mã tạm và giả thuyết/phép kiểm cho cả 40 mục; 16 mục mức hỗ trợ thấp được ưu tiên rà trong `local/triage_review.md`, không tạo mã ngoài bốn mã quy định.
+- [x] Đã ghi mã tạm và giả thuyết/phép kiểm cho cả 40 mục; các đánh giá mức hỗ trợ của bản nháp AI cũ không áp dụng cho bản nhận từ main, không tạo mã ngoài bốn mã quy định.
 - [ ] Chuyển trường hợp nghi LBL có căn cứ cho Giang; phản biện chéo theo bảng và thống nhất với Khôi khi bất đồng.
 
 ### 5.3. Hợp nhất và nộp phút 90
@@ -369,7 +369,7 @@ Người dẫn: **Manh**. Đầu ra: báo cáo nhóm, 5 báo cáo cá nhân, `de
 - [x] Đã cập nhật báo cáo nhóm với recall, phát hiện T2–T3, phép tính trọng số và đề xuất Hold tạm; phần nguyên nhân và căn cứ sửa còn chờ T4–T5.
 - [ ] Điền `report/team/group_report.md` tại chỗ, thay tên nhóm bằng T012; giữ báo cáo khoảng một trang theo yêu cầu.
 - [x] Đã ghi kết luận số liệu: recall 83,38% → 79,78%, 245 lượt khớp bị mất, IDSW 49 → 94; chưa khẳng định nguyên nhân gốc.
-- [x] Đã đếm mã tạm MDL/LBL/SNS/PRC = 23/10/6/1, tổng 40, ghi rõ đây là bản nháp chưa kiểm trực quan hoặc chấm đúng.
+- [x] Đã đếm mã tạm MDL/LBL/SNS/PRC = 18/7/12/3, tổng 40, ghi rõ đây là bản nháp chưa kiểm trực quan hoặc chấm đúng.
 - [ ] Cập nhật bảng đếm theo bản cuối sau xác minh/phản biện, giữ rõ mẫu số và giới hạn.
 - [x] Đã nêu mẫu v2 ưu tiên loại lỗi, có thể chồng hộp/frame; chưa đủ chứng cứ quy 245 lượt suy giảm cho MDL/LBL/SNS/PRC.
 - [ ] Mỗi phát hiện có nguyên nhân, bằng chứng số, khuyến nghị và ưu tiên; đưa căn cứ sửa nhãn theo số thứ tự dòng CSV vào báo cáo.
