@@ -18,7 +18,7 @@ Tài liệu theo dõi công việc của nhóm. Đánh dấu `[x]` khi đã hoà
 ## Checklist chung cho mỗi thành viên
 
 - [ ] Xác nhận quyền truy cập repo, đọc [hướng dẫn lab](docs/lab-day28.html) và [quy định dữ liệu](RULES.md).
-- [ ] Dùng mã nhóm **T012** thống nhất; kiểm tra môi trường bằng `python check_setup.py`.
+- [x] Dùng mã nhóm **T012** thống nhất; kiểm tra môi trường bằng `python check_setup.py`.
 - [ ] Phân loại 8 episode được giao trong mẫu 40; mỗi bằng chứng có ít nhất một con số. Khi chưa chắc, ghi giả thuyết còn lại và phép đo phân biệt.
 - [ ] Phản biện ít nhất 5 episode của người được chỉ định ở bảng dưới; trao đổi với Khôi khi có bất đồng.
 - [ ] Tạo và hoàn thành báo cáo cá nhân từ [mẫu](templates/individual_report.md), ghi việc đã làm, đường dẫn kết quả, một kết quả đã kiểm, cách kiểm và điều đã học.
@@ -55,8 +55,8 @@ Thứ tự episode là thứ tự hiển thị trong mẫu T012. Mỗi người 
 
 **Phụ trách:** dẫn T4, quản lý mẫu và hợp nhất kết quả phân loại.
 
-- [ ] Lấy mẫu bằng mã T012; dùng `python -m evalkit --sample T012` và đối chiếu `sample40.json` với mẫu trong `error_triage.html`.
-- [ ] Giao episode theo bảng trên, hướng dẫn mọi người xuất kết quả và phản biện chéo.
+- [x] Lấy mẫu bằng mã T012; dùng `python -m evalkit --sample T012` và đối chiếu `sample40.json` với mẫu trong `error_triage.html`.
+- [x] Giao episode theo bảng trên, hướng dẫn mọi người xuất kết quả và phản biện chéo.
 - [ ] Hợp nhất kết quả, kiểm tra cảnh báo trùng khi nhập và xử lý trường hợp chưa thống nhất.
 - [ ] Kiểm đủ 40 episode, mỗi episode có mã nguyên nhân và `evidence` chứa số; kiểm trạng thái “Đã gán 40/40” và “có số 40/40”.
 - [ ] Không gán hàng loạt chỉ theo loại lỗi; ghi giả thuyết và phép đo bổ sung khi chưa đủ chứng cứ.
@@ -68,13 +68,13 @@ Thứ tự episode là thứ tự hiển thị trong mẫu T012. Mỗi người 
 
 **Phụ trách:** dẫn T5, chọn và kiểm tra các thao tác sửa nhãn.
 
-- [ ] Xem các trường hợp nghi lỗi nhãn và xác nhận căn cứ bằng điểm LiDAR.
-- [ ] Đề xuất tối đa 30 thao tác; ghi lý do và số đo hỗ trợ từng thao tác để đưa vào báo cáo nhóm.
-- [ ] Kiểm lỗi từng dòng trong giao diện; nếu tách hoặc gộp track, kiểm lại ID trong các dòng phía sau.
-- [ ] Xuất `ket-qua/fixes.csv`, rà lại định dạng, số thao tác và căn cứ trước khi bàn giao.
+- [x] Xem các trường hợp nghi lỗi nhãn và xác nhận căn cứ bằng điểm LiDAR.
+- [x] Đề xuất tối đa 30 thao tác; ghi lý do và số đo hỗ trợ từng thao tác để đưa vào báo cáo nhóm.
+- [x] Kiểm lỗi từng dòng trong giao diện; nếu tách hoặc gộp track, kiểm lại ID trong các dòng phía sau.
+- [x] Xuất `ket-qua/fixes.csv`, rà lại định dạng, số thao tác và căn cứ trước khi bàn giao.
 - [ ] Phối hợp người phụ trách nộp để commit và push tag `fixes-d28` trước phút 110; đây là lần nộp để coach chấm.
-- [ ] Chuyển căn cứ sửa nhãn và kết quả tổng hợp từ coach khi có cho Manh.
-- [ ] Hoàn thành checklist chung, episode 17–24 và phản biện phần của Manh.
+- [x] Chuyển căn cứ sửa nhãn và kết quả tổng hợp từ coach khi có cho Manh.
+- [x] Hoàn thành checklist chung, episode 17–24 và phản biện phần của Manh.
 
 ## P4 · Phạm Đức Manh — Trưởng báo cáo
 
@@ -92,23 +92,23 @@ Thứ tự episode là thứ tự hiển thị trong mẫu T012. Mỗi người 
 
 **Phụ trách:** theo dõi tiến độ, hồ sơ, quyền truy cập và các mốc nộp.
 
-- [ ] Xác nhận `TEAM.md`, mã T012, phân công và môi trường sẵn sàng trước phút 10.
+- [x] Xác nhận `TEAM.md`, mã T012, phân công và môi trường sẵn sàng trước phút 10.
 - [ ] Kiểm phương án repo và quyền đọc của coach theo xác nhận của lớp trước phút 110.
-- [ ] Nhắc từng mốc trong bảng; kiểm tra người phụ trách đã bàn giao tệp và phản biện chéo.
+- [x] Nhắc từng mốc trong bảng; kiểm tra người phụ trách đã bàn giao tệp và phản biện chéo.
 - [ ] Kiểm việc gửi `triage.json` và `sample40.json` trước phút 90.
 - [ ] Phối hợp người có quyền Git kiểm tra, commit và push `fixes-d28` trước phút 110; xác nhận tag trên GitHub.
 - [ ] Đối chiếu checklist hồ sơ cuối; phối hợp commit, push `nop-d28` và nhánh nộp trước phút 135, rồi kiểm tra tag và quyền đọc.
 - [ ] Nhắc cả nhóm trình bày, gửi exit ticket và nộp URL repo trên LMS đúng hướng dẫn.
-- [ ] Hoàn thành checklist chung, episode 33–40 và phản biện phần của Quang.
+- [x] Hoàn thành checklist chung, episode 33–40 và phản biện phần của Quang.
 
 ## Checklist kết quả đầu ra và hoàn thành
 
 ### Hồ sơ bắt buộc
 
-- [ ] `TEAM.md`: mã T012, đủ thành viên và phân công.
+- [x] `TEAM.md`: mã T012, đủ thành viên và phân công.
 - [x] `ket-qua/metrics_repro.md`: kết quả v1/v2, gộp và theo sequence, có tử số/mẫu số và đối chiếu số công bố.
 - [x] `ket-qua/slices.md`: ít nhất 4 lát có tử số/mẫu số; có phân tích theo thời gian và khoảng đứt.
-- [ ] `ket-qua/sample40.json`: đúng mẫu T012 và khớp giao diện.
+- [x] `ket-qua/sample40.json`: đúng mẫu T012 và khớp giao diện.
 - [ ] `ket-qua/triage.json`: đủ 40 episode, không trùng, bằng chứng mỗi mục có số.
 - [ ] `ket-qua/fixes.csv`: tối đa 30 thao tác, đã kiểm lỗi và nộp tại tag `fixes-d28`.
 - [ ] `report/team/group_report.md`: hoàn chỉnh, gồm phát hiện, căn cứ sửa nhãn, recall có trọng số và giới hạn kết luận.
