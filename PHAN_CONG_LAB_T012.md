@@ -39,13 +39,17 @@ Thứ tự episode là thứ tự hiển thị trong mẫu T012. Mỗi người 
 
 **Phụ trách:** dẫn T2–T3, tái lập chỉ số và phân tích lát; bàn giao số liệu cho Manh.
 
-- [ ] Chạy `python -m evalkit --metrics all --v1` và `python -m evalkit --metrics all`.
-- [ ] Ghi kết quả v1 và v2, gộp và theo sequence, vào `ket-qua/metrics_repro.md`; ghi tử số, mẫu số và giao thức đo.
-- [ ] Đối chiếu số công bố; giải thích chênh lệch nếu có, thay vì tự giả định kết quả khớp.
-- [ ] Phân tích ít nhất 4 lát trong `ket-qua/slices.md`, ghi tử số/mẫu số từng ô và chỉ ra lát làm thay đổi kết luận.
-- [ ] Phân tích theo vị trí trong sequence và khoảng đứt dữ liệu; chuyển phát hiện có bằng chứng cho nhóm.
-- [ ] Cung cấp số liệu theo class để nhóm tính recall có trọng số, dùng cùng bộ trọng số cho v1 và v2; báo IDSW riêng.
-- [ ] Hoàn thành checklist chung, episode 1–8 và phản biện phần của Khôi.
+- [x] Chạy `python -m evalkit --metrics all --v1` và `python -m evalkit --metrics all`.
+- [x] Ghi kết quả v1 và v2, gộp và theo sequence, vào `ket-qua/metrics_repro.md`; ghi tử số, mẫu số và giao thức đo.
+- [x] Đối chiếu số công bố; giải thích chênh lệch nếu có, thay vì tự giả định kết quả khớp.
+- [x] Phân tích ít nhất 4 lát trong `ket-qua/slices.md`, ghi tử số/mẫu số từng ô và chỉ ra lát làm thay đổi kết luận.
+- [x] Phân tích theo vị trí trong sequence và khoảng đứt dữ liệu; chuyển phát hiện có bằng chứng cho nhóm.
+- [x] Cung cấp số liệu theo class để nhóm tính recall có trọng số, dùng cùng bộ trọng số cho v1 và v2; báo IDSW riêng.
+- [x] Đã rà số liệu và xuất 8 đề xuất #1–8 tại `local/triage_quang_1_8.json`, lập hồ sơ căn cứ/phép kiểm; có 5 bất đồng chờ Khôi.
+- [x] Đã phản biện số liệu đủ 8 ca #9–16 của Khôi tại `local/phan_bien_khoi_9_16.md`; chưa ghi nhận trao đổi/thống nhất trực tiếp.
+- [x] Đã hoàn thiện [báo cáo cá nhân Quang](report/team/2A202603056_NguyenVietQuang.md), kiểm độc lập tác động sửa P3, chuẩn bị bản bàn giao số liệu và exit ticket trong `local/`.
+- [ ] Khôi/Manh xác nhận nhận và xử lý hồ sơ; xác minh các mã còn bất định, chốt bản nhóm.
+- [ ] Quang đọc lại, trình bày/chất vấn, gửi exit ticket và tự nộp URL repo trên LMS theo kênh/hạn lớp xác nhận.
 
 ## P2 · Lê Tuấn Khôi — Trưởng phân loại
 
@@ -102,8 +106,8 @@ Thứ tự episode là thứ tự hiển thị trong mẫu T012. Mỗi người 
 ### Hồ sơ bắt buộc
 
 - [ ] `TEAM.md`: mã T012, đủ thành viên và phân công.
-- [ ] `ket-qua/metrics_repro.md`: kết quả v1/v2, gộp và theo sequence, có tử số/mẫu số và đối chiếu số công bố.
-- [ ] `ket-qua/slices.md`: ít nhất 4 lát có tử số/mẫu số; có phân tích theo thời gian và khoảng đứt.
+- [x] `ket-qua/metrics_repro.md`: kết quả v1/v2, gộp và theo sequence, có tử số/mẫu số và đối chiếu số công bố.
+- [x] `ket-qua/slices.md`: ít nhất 4 lát có tử số/mẫu số; có phân tích theo thời gian và khoảng đứt.
 - [ ] `ket-qua/sample40.json`: đúng mẫu T012 và khớp giao diện.
 - [ ] `ket-qua/triage.json`: đủ 40 episode, không trùng, bằng chứng mỗi mục có số.
 - [ ] `ket-qua/fixes.csv`: tối đa 30 thao tác, đã kiểm lỗi và nộp tại tag `fixes-d28`.

@@ -62,7 +62,7 @@
 
 ## Khoảng đứt: gộp và theo từng sequence
 
-Gộp gần đứt giảm 45/1077 = 4,18 điểm, ngoài cửa sổ giảm 200/5739 = 3,49 điểm. Recall tuyệt đối gần đứt vẫn cao hơn ngoài cửa sổ; cần xét từng sequence và thành phần class, không kết luận mọi lỗi gần đứt đều là PRC.
+Gộp gần đứt giảm 45/1077 = 4,18 điểm, ngoài cửa sổ giảm 200/5739 = 3,48 điểm. Recall tuyệt đối gần đứt vẫn cao hơn ngoài cửa sổ; cần xét từng sequence và thành phần class, không kết luận mọi lỗi gần đứt đều là PRC.
 
 | Sequence | Vùng | Recall v1 (a/b) | Recall v2 (a/b) | Δ (điểm %) |
 | --- | --- | --- | --- | --- |

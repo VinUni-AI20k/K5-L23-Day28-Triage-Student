@@ -76,3 +76,18 @@ IoU 0.5 vẫn cho recall v2 thấp hơn v1 (5598/6816 → 5359/6816). Chỉ đ�
 - `.venv/bin/python -m pytest -q tests`: 9 passed; gồm kiểm tái lập số công bố và tính ổn định của mẫu khi có gói dữ liệu.
 - Phân tích tổng hợp bổ sung chạy bằng `.venv/bin/python local/measure_day28.py`; helper và JSON trung gian giữ trong `local/`, không đưa dữ liệu từng hộp vào báo cáo.
 - Các bảng số liệu đã sẵn trong repo để dùng cho báo cáo nhóm; việc người phụ trách nhận bàn giao ngoài repo chưa được xác nhận.
+
+
+## P1 kiểm độc lập tác động bản sửa P3
+
+Áp lần lượt 30 thao tác trong `fixes.csv` vào bản sao nhãn trong RAM, rồi khớp lại cùng dự đoán/giao thức IoU 0.3. Không thay dữ liệu đầu vào. ID split theo số dòng toàn file; kiểm những dòng sau trên ID đã sửa. Đây là kiểm tác động của đề xuất P3, không phải điểm chất lượng nhãn coach.
+
+| Chỉ số | Nhãn ban đầu v1 / v2 | Sau thử sửa P3 v1 / v2 |
+| --- | --- | --- |
+| Tổng hộp nhãn | 6816 / 6816 | 6771 / 6771 |
+| TP | 5683 / 5438 | 5683 / 5438 |
+| Recall | 83,38% (5683/6816) / 79,78% (5438/6816) | 83,93% (5683/6771) / 80,31% (5438/6771) |
+| IDSW | 49 / 94 | 44 / 89 |
+| Frag | 207 / 225 | 207 / 225 |
+
+Kết quả khớp số tổng hợp trong báo cáo P3. Recall tăng do mẫu số giảm 45 lượt nhãn trong khi TP giữ nguyên; không coi đây là mô hình được cải thiện hoặc bằng chứng nhãn đã đúng. Hai bản vẫn chênh 245 TP; phần kết luận chính và các lát ở trên giữ nhãn gốc làm mốc. Chạy lại bằng `.venv/bin/python -B local/audit_quang.py`; helper và kết quả chi tiết `local/audit_quang.json` không commit.
