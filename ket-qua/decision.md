@@ -5,7 +5,7 @@
 | Đối tượng | Quyết định đề xuất | Lý do kèm số liệu | Điều kiện / việc cần làm |
 | --- | --- | --- | --- |
 | Mô hình v2 | Hold | Recall 5683/6816 → 5438/6816; class 5 mất 210/245 lượt khớp, IDSW 49 → 94 | Khôi dẫn kiểm 40 episode và tách nguyên nhân; Quang đo lại trên cùng giao thức sau xử lý; nhóm thống nhất tiêu chí chấp nhận class 5 và IDSW trước khi xem lại Release |
-| Bộ nhãn 5 sequence | Hold để xác minh | Đã có 40 mã triage tạm nhưng chưa kiểm trực quan/phản biện; chưa có fixes được xác minh LiDAR hoặc kết quả chất lượng nhãn coach trả | Giang chỉ đề xuất sửa khi có bằng chứng trực quan, tối đa 30 thao tác; ghi căn cứ vào báo cáo, nộp đúng một lần theo mốc coach |
+| Bộ nhãn 5 sequence | Hold để xác minh | Đã có 40 mã triage tạm và fixes.csv 30 thao tác từ P3/main; định dạng và thứ tự sửa đã kiểm đạt, căn cứ LiDAR do P3 báo cáo; chưa có bản triage cuối hoặc điểm chất lượng nhãn coach trả | Giang/P3 cùng nhóm rà căn cứ LiDAR của bản 30 thao tác đã bàn giao, tổng hợp căn cứ vào báo cáo và nộp đúng một lần theo mốc coach |
 
 ## Giới hạn và tiêu chí xem lại
 

@@ -19,7 +19,7 @@
 
 ## Căn cứ sửa nhãn
 
-Chưa có `fixes.csv`; cần xác minh LiDAR ở T4–T5, ghi căn cứ theo từng dòng sửa và kết quả tổng hợp coach trả. Không dùng độ khớp dự đoán làm căn cứ sửa.
+Đã nhận `ket-qua/fixes.csv` gồm 30 thao tác từ P3/main (PR #2). Bộ kiểm HTML xác nhận 30/30 dòng hợp lệ theo thứ tự, gồm các ID mới sau split. Căn cứ LiDAR và phép đo trước/sau do P3 ghi trong [báo cáo cá nhân](2A202603073_NguyenTruongGiang.md); nhóm cần đối chiếu phần căn cứ và cập nhật kết quả chất lượng nhãn khi coach trả. Không dùng mức khớp dự đoán làm căn cứ sửa.
 
 ## Phát hiện và khuyến nghị
 

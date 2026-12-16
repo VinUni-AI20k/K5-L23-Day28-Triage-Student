@@ -4,7 +4,7 @@
 
 **Nhánh làm việc:** `2A202603056`. Đây là nhánh lưu tiến độ; chưa tạo các tag nộp `fixes-d28` hoặc `nop-d28`.
 
-**Trạng thái thực hiện mới nhất:** T2–T3 và mẫu T012 đã xong; đã tạo **bản triage tạm 40/40** trong `ket-qua/triage.json`, có số đo thực tế, lý do, giả thuyết khác và phép kiểm cho từng mục. HTML đã được cập nhật để tự nạp bản nháp T012 vào các mục trống khi tải trang, giữ mục đã lưu; đã kiểm trên Chrome headless cả mở mới, tải lại và đổi nhóm. **Các mã vẫn là đề xuất từ phép đo số, chưa kiểm trực quan/phản biện hoặc chấm đúng nguyên nhân.** T5 chưa có căn cứ sửa nhãn đã xác nhận.
+**Trạng thái thực hiện mới nhất:** T2–T3 và mẫu T012 đã xong; đã tạo **bản triage tạm 40/40** trong `ket-qua/triage.json`, có số đo thực tế, lý do, giả thuyết khác và phép kiểm cho từng mục. HTML đã được cập nhật để tự nạp bản nháp T012 vào các mục trống khi tải trang, giữ mục đã lưu; đã kiểm trên Chrome headless cả mở mới, tải lại và đổi nhóm. **Các mã vẫn là đề xuất từ phép đo số, chưa kiểm trực quan/phản biện hoặc chấm đúng nguyên nhân.** Đã nhận `fixes.csv` và báo cáo P3 từ main sau PR #2; 30 thao tác qua bộ kiểm HTML, còn chờ nhóm/coach xác nhận mốc nộp và kết quả chất lượng nhãn.
 
 | Hạng mục | Trạng thái đã kiểm | Bằng chứng / phần còn lại |
 | --- | --- | --- |
@@ -17,8 +17,8 @@
 | T3: cắt lát/thời gian | Hoàn thành tính toán và báo cáo | `ket-qua/slices.md`: 18 dòng phân lát (17 có mẫu), thời gian từng sequence, khoảng đứt và cụm track miss |
 | T4: mẫu 40 | Đã tạo và kiểm bằng mã | `ket-qua/sample40.json`: T012, v2, IoU 0.3, đúng 40 mã/thứ tự của hàm HTML; 16 id, 14 miss, 4 cls, 4 size, 2 fp |
 | T4: nguyên nhân | Đã có bản nháp 40/40, chờ rà | MDL 23, LBL 10, SNS 6, PRC 1; 24 mục mức hỗ trợ vừa, 16 mục thấp; mọi mục ghi rõ tạm, không coi mức này là xác suất đúng |
-| T5: sửa nhãn | Chưa làm | Chưa có căn cứ sửa trực quan và `fixes.csv`; chưa nộp fixes |
-| T6: báo cáo/trọng số/quyết định | Đã có số liệu và tổng hợp triage tạm | Báo cáo đã thêm đếm mã tạm/mẫu số 40, giới hạn và cách kiểm gợi ý AI; còn xác minh nguyên nhân, sửa nhãn, slide, đóng góp cá nhân và quyết định cuối |
+| T5: sửa nhãn | Đã nhận bản P3 từ main, kiểm định dạng đạt | `fixes.csv` có 30/30 thao tác hợp lệ theo đúng thứ tự bằng bộ kiểm HTML; căn cứ được P3 nêu trong báo cáo cá nhân. Chưa xác nhận tag nộp hoặc điểm coach |
+| T6: báo cáo/trọng số/quyết định | Đã có số liệu và tổng hợp triage tạm | Báo cáo đã thêm đếm mã tạm/mẫu số 40, giới hạn và cách kiểm gợi ý AI; còn xác minh nguyên nhân, rà căn cứ sửa với P3, slide, đóng góp cá nhân của các thành viên còn lại và quyết định cuối |
 | Git/LMS/coach | Chưa nộp, chưa xác minh bên ngoài | Chưa tạo tag nộp; chưa kiểm quyền coach, xác nhận thành viên, gửi tệp và nộp LMS |
 
 **HTML đã tự nạp bản nháp T012.** Mở lại `error_triage.html` hoặc bấm **Ctrl+Shift+R** trên trang đang mở. Khi chưa chọn nhóm, trang dùng T012 và mở thẻ 3/episode đầu; nếu đã chọn nhóm khác, trang giữ nhóm đó, bạn chọn T012 để xem bản nháp.
@@ -333,6 +333,8 @@ python -m evalkit --episodes sequence_01 --v1
 ## 6. Sửa nhãn có bằng chứng · T5, phút 90–110
 
 Người dẫn: **Giang**. Thường phối hợp người có quyền Git để nộp. Đầu ra: `ket-qua/fixes.csv`.
+
+- [x] Đã nhận `fixes.csv` và báo cáo P3 hoàn thiện từ main (PR #2); kiểm đủ 30 thao tác, 0 dòng lỗi bằng chính `checkFixRows`/`parseFixCsv` của HTML. Giữ nguyên báo cáo P3; việc nộp một lần/tag và chấm chất lượng vẫn chờ xác nhận.
 
 - [ ] Chọn các lỗi nhãn đã xác nhận bằng điểm LiDAR; ưu tiên thao tác có căn cứ rõ trong giới hạn 30, không cần dùng hết 30 dòng.
 - [ ] Thực hiện ở thẻ 4 của `error_triage.html`; chọn **track nhãn**, không dùng ID dự đoán thay cho nhãn.
