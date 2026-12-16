@@ -128,6 +128,9 @@ window.D28_MISSING = [];
 })();
 </script>
 
+<!-- Bản phân loại cục bộ tùy chọn; dữ liệu riêng giữ ngoài tệp HTML. -->
+<script src="local/triage_draft.js" onerror="window.D28_TRIAGE_DRAFT = null;"></script>
+
 <script>
 "use strict";
 const $ = (s, r = document) => r.querySelector(s);
@@ -211,8 +214,38 @@ function sampleEps(code) {
 }
 
 // ------------------------------------------------------------ trạng thái
+function mergeLocalDraft(current, draft, code, sample, version, iou) {
+  const result = {triage: current || {}, added: 0, kept: 0, matched: false, invalid: false};
+  if (!draft || draft.group_code !== code) return result;
+  const ids = sample.map(e => e.ep);
+  if (draft.version !== version || draft.iou !== iou || !Array.isArray(draft.sample) ||
+      draft.sample.length !== ids.length || draft.sample.some((ep, i) => ep !== ids[i]) ||
+      !Array.isArray(draft.triage) || draft.triage.length !== ids.length) {
+    result.invalid = true; return result;
+  }
+  const allowed = new Set(ids), seen = new Set();
+  for (const answer of draft.triage) {
+    if (!answer || !allowed.has(answer.ep) || seen.has(answer.ep) ||
+        !CAUSES.some(c => c[0] === answer.root_cause) ||
+        typeof answer.evidence !== "string" || !hasDigit(answer.evidence)) {
+      result.invalid = true; return result;
+    }
+    seen.add(answer.ep);
+  }
+  result.triage = Object.assign({}, current);
+  for (const answer of draft.triage) {
+    const before = result.triage[answer.ep];
+    if (before && (before.root_cause || before.evidence)) { result.kept++; continue; }
+    result.triage[answer.ep] = {root_cause: answer.root_cause, evidence: answer.evidence};
+    result.added++;
+  }
+  result.matched = true;
+  return result;
+}
+
 let CODE = "", SAMPLE = [], SIDX = new Map();
 let ST = {triage: {}, fixes: []};
+let LOCAL_DRAFT = null;
 function stKey() { return "d28:" + (CODE || "_"); }
 function loadState() {
   try { ST = JSON.parse(localStorage.getItem(stKey()) || "null") || {triage: {}, fixes: []}; }
@@ -227,6 +260,8 @@ function setCode(code) {
   loadState();
   SAMPLE = CODE ? sampleEps(CODE) : [];
   SIDX = new Map(SAMPLE.map((e, i) => [e.ep, i]));
+  LOCAL_DRAFT = mergeLocalDraft(ST.triage, window.D28_TRIAGE_DRAFT, CODE, SAMPLE, D.version || "v2", D.iou);
+  if (LOCAL_DRAFT.matched && LOCAL_DRAFT.added) { ST.triage = LOCAL_DRAFT.triage; save(); }
   const okCode = /^[A-Z0-9_-]{2,24}$/.test(CODE);
   $("#codeInfo").innerHTML = CODE ? `Mẫu ${SAMPLE.length}/${ALL.length} episode cho mã <b>${esc(CODE)}</b>` +
     (okCode ? "" : ' <span class="warn">— nên dùng chữ không dấu, số, “_” hoặc “-” để mẫu giống hệt evalkit</span>') : "";
@@ -351,6 +386,8 @@ function renderSampleList() {
   for (const e of SAMPLE) { const t = ST.triage[e.ep]; if (t && cc[t.root_cause] != null) cc[t.root_cause]++; }
   let h = `<h3>Mẫu của ${esc(CODE)}</h3>
   <p class="small">Đã gán <b>${done}/${SAMPLE.length}</b>, có số trong bằng chứng <b class="${withNum < done ? "warn" : ""}">${withNum}/${done}</b>. ${CAUSES.map(c => `${c[0]} ${cc[c[0]]}`).join(" · ")}</p>
+  ${LOCAL_DRAFT && LOCAL_DRAFT.matched ? `<p class="small warn">Đã có bản phân loại gợi ý cho ${SAMPLE.length} episode: bổ sung ${LOCAL_DRAFT.added} mục trống, giữ ${LOCAL_DRAFT.kept} mục đã lưu. Bản gợi ý chưa được kiểm trực quan; xem lại bằng chứng và các giả thuyết trước khi chốt.</p>` : ""}
+  ${LOCAL_DRAFT && LOCAL_DRAFT.invalid ? '<p class="small warn">Bản phân loại gợi ý không khớp mẫu hoặc giao thức hiện tại nên chưa được nạp. Bạn có thể dùng nút Nhập triage.json.</p>' : ""}
   <div class="row" style="gap:6px;margin-bottom:8px">
     <button id="expTriage" class="pri">Xuất triage.json</button><button id="expSample">Xuất sample40.json</button>
     <label class="small">Nhập triage.json <input type="file" id="impTriage" accept=".json,application/json"></label>
@@ -850,8 +887,10 @@ heatCv.onclick = ev => { const e = heatHit(ev); if (e) openEp(e.ep); };
 $("#btnCode").onclick = () => { const c = $("#code").value; if (!/^[A-Za-z0-9_-]{2,24}$/.test(c.trim())) { alert("Mã nhóm cần 2–24 chữ không dấu, số, dấu - hoặc _."); return; } setCode(c); showTab("sample"); };
 $("#code").onkeydown = ev => { if (ev.key === "Enter") $("#btnCode").click(); };
 renderReport();
-setCode(localStorage.getItem("d28:last") || "");
-window.D28_APP = {fnv1a, sampleEps, fixErrors, checkFixRows};   // để kiểm thử trong console
+const draftCode = window.D28_TRIAGE_DRAFT && window.D28_TRIAGE_DRAFT.group_code;
+setCode(localStorage.getItem("d28:last") || (/^[A-Z0-9_-]{2,24}$/.test(draftCode || "") ? draftCode : ""));
+if (LOCAL_DRAFT && LOCAL_DRAFT.matched && SAMPLE.length) openEp(SAMPLE[0].ep);
+window.D28_APP = {fnv1a, sampleEps, fixErrors, checkFixRows, mergeLocalDraft};   // để kiểm thử trong console
 </script>
 </body>
 </html>
