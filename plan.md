@@ -4,7 +4,7 @@
 
 **Nhánh làm việc:** `2A202603056`. Đây là nhánh lưu tiến độ; chưa tạo các tag nộp `fixes-d28` hoặc `nop-d28`.
 
-**Trạng thái thực hiện mới nhất:** T2–T3 và mẫu T012 đã xong; đã nhận **bản triage tạm 40/40 của Khôi/P2 trên main** trong `ket-qua/triage.json`, giữ đủ mã mẫu và bằng chứng có số; bản này thay bản nháp AI cũ khi hợp nhất PR #1. HTML đã được cập nhật để tự nạp bản nháp T012 vào các mục trống khi tải trang, giữ mục đã lưu; đã kiểm trên Chrome headless cả mở mới, tải lại và đổi nhóm. **Các mã vẫn là đề xuất từ phép đo số, chưa kiểm trực quan/phản biện hoặc chấm đúng nguyên nhân.** Đã nhận `fixes.csv` và báo cáo P3 từ main sau PR #2; 30 thao tác qua bộ kiểm HTML, còn chờ nhóm/coach xác nhận mốc nộp và kết quả chất lượng nhãn.
+**Trạng thái thực hiện mới nhất:** T2–T3 và mẫu T012 đã xong; đã nhận **bản triage tạm 40/40 của Khôi/P2 trên main** trong `ket-qua/triage.json`, giữ đủ mã mẫu và bằng chứng có số; bản này thay bản nháp AI cũ khi hợp nhất PR #1. HTML đã được cập nhật để tự nạp bản nháp T012 vào các mục trống khi tải trang, giữ mục đã lưu; đã kiểm trên Chrome headless cả mở mới, tải lại và đổi nhóm. **P1 đã rà số liệu 8 ca của mình, phản biện số liệu 8 ca của Khôi và hoàn thiện báo cáo cá nhân. Các mã còn là đề xuất, chưa xác minh trực quan hoặc thống nhất với Khôi/coach.** Đã nhận `fixes.csv` và báo cáo P3 từ main sau PR #2; 30 thao tác qua bộ kiểm HTML, còn chờ nhóm/coach xác nhận mốc nộp và kết quả chất lượng nhãn.
 
 | Hạng mục | Trạng thái đã kiểm | Bằng chứng / phần còn lại |
 | --- | --- | --- |
@@ -16,7 +16,7 @@
 | T2: tái lập | Hoàn thành tính toán và báo cáo | `ket-qua/metrics_repro.md`: 5683/6816 → 5438/6816; IDSW 49 → 94; số đếm khớp công bố, tỉ lệ khớp sau làm tròn |
 | T3: cắt lát/thời gian | Hoàn thành tính toán và báo cáo | `ket-qua/slices.md`: 18 dòng phân lát (17 có mẫu), thời gian từng sequence, khoảng đứt và cụm track miss |
 | T4: mẫu 40 | Đã tạo và kiểm bằng mã | `ket-qua/sample40.json`: T012, v2, IoU 0.3, đúng 40 mã/thứ tự của hàm HTML; 16 id, 14 miss, 4 cls, 4 size, 2 fp |
-| T4: nguyên nhân | Đã có bản nháp 40/40, chờ rà | MDL 18, LBL 7, SNS 12, PRC 3; lấy bản Khôi/P2 trên main, chưa kiểm BEV hoặc phản biện nên chưa phải kết luận cuối |
+| T4: nguyên nhân | Bản nhóm 40/40; P1 đã rà/phản biện số liệu phần mình | MDL 18, LBL 7, SNS 12, PRC 3 theo bản nhóm. P1 có 5 đề xuất đổi mã riêng và phản biện 8 ca của Khôi; chờ thống nhất và kiểm trực quan |
 | T5: sửa nhãn | Đã nhận bản P3 từ main, kiểm định dạng đạt | `fixes.csv` có 30/30 thao tác hợp lệ theo đúng thứ tự bằng bộ kiểm HTML; căn cứ được P3 nêu trong báo cáo cá nhân. Chưa xác nhận tag nộp hoặc điểm coach |
 | T6: báo cáo/trọng số/quyết định | Đã có số liệu và tổng hợp triage tạm | Báo cáo đã thêm đếm mã tạm/mẫu số 40, giới hạn và cách kiểm gợi ý AI; còn xác minh nguyên nhân, rà căn cứ sửa với P3, slide, đóng góp cá nhân của các thành viên còn lại và quyết định cuối |
 | Git/LMS/coach | Chưa nộp, chưa xác minh bên ngoài | Chưa tạo tag nộp; chưa kiểm quyền coach, xác nhận thành viên, gửi tệp và nộp LMS |
@@ -26,12 +26,26 @@
 1. Bản nháp bổ sung những mục trống và lưu vào trình duyệt; các mục đã có nguyên nhân hoặc bằng chứng được giữ nguyên. Banner ở thẻ 3 cho biết số mục bổ sung và số mục giữ lại. Câu trả lời đang làm dở vẫn cần tự hoàn thiện nếu thiếu mã/số liệu.
 2. Nguồn bản nháp là `ket-qua/triage.json`; dữ liệu cho trình duyệt nằm trong `local/triage_draft.js`, được Git bỏ qua. Sau khi sửa JSON trên máy, chạy `.venv/bin/python local/sync_triage_browser.py` rồi tải lại trang; các mục đã lưu trong trình duyệt vẫn được bảo toàn.
 3. Nút **Nhập triage.json** vẫn dùng được; khi nhập thủ công, công cụ giữ mục cũ nếu xung đột và báo danh sách để rà. Các chức năng này đều đã được kiểm bằng mã.
-4. Cả 40 mã hiện theo bản Khôi/P2 trên main và vẫn là đề xuất chưa kiểm BEV/phản biện. Danh sách mức hỗ trợ trong `local/triage_review.md` thuộc bản nháp AI cũ, không dùng làm đánh giá cho bản mới; cần rà lại 40 mục trước khi xuất bản cuối.
+4. Cả 40 mã hiện theo bản Khôi/P2 trên main và vẫn là đề xuất. P1 đã rà số liệu #1–8, phản biện số liệu #9–16; Khôi chưa xác nhận hợp nhất và chưa kiểm BEV để chốt nguyên nhân. Danh sách mức hỗ trợ trong `local/triage_review.md` thuộc bản nháp AI cũ, không dùng làm đánh giá cho bản mới; cần rà lại 40 mục trước khi xuất bản cuối.
 5. Với LBL đã xác minh LiDAR, làm T5 theo phần 6. Việc gửi coach, mốc nộp và tag chưa được xác nhận.
 
 Phép đo đã dùng: v1/v2 trên cùng hộp-frame, đối chiếu ID ở hai lần khớp, số điểm/khoảng cách, biến động kích thước/hướng/chuyển động sau bù ego, mức chồng hình học v1/v2 của fp và cụm lỗi quanh khoảng đứt. Không dùng nhãn chuẩn hoặc nguồn dữ liệu khác. Trọng số/ngưỡng mô tả trong helper là quy tắc lập giả thuyết, chưa được hiệu chỉnh bằng đáp án coach.
 
 Bằng chứng kiểm định dạng/nhập: `node local/check_triage_import.cjs`; kiểm trình duyệt thật: `.venv/bin/python local/check_auto_triage_browser.py` (đã chạy đạt bằng Chrome headless). Mã đo/sinh bản nháp: `local/draft_triage.py`, `local/build_triage_draft.py`; các helper và hồ sơ rà giữ trong `local/`, được Git bỏ qua; bộ sinh nháp cũ không được dùng để ghi đè bản triage của Khôi trên main. File xuất theo đúng schema của UI; độ đúng mã nguyên nhân chưa được xác nhận. Giữ ảnh và dữ liệu từng hộp trong phạm vi được lớp duyệt theo `RULES.md`.
+
+
+## Phần Quang/P1 · tiến độ và việc tiếp theo
+
+- [x] T2–T3: đủ báo cáo, tử số/mẫu số, giao thức, độ nhạy, lát/thời gian và số liệu trọng số. Sửa cách làm tròn ngoài khoảng đứt thành 200/5739 = 3,48 điểm phần trăm.
+- [x] Rà số liệu đủ #1–8, xuất `local/triage_quang_1_8.json` và `local/ra_soat_quang_1_8.md`; đề xuất MDL 6/8, LBL 1/8, PRC 1/8. Có 5 bất đồng so bản nhóm, mỗi ca có giả thuyết/phép kiểm. File nhóm giữ để Khôi xử lý.
+- [x] Phản biện số liệu 8 ca #9–16 của Khôi, ghi từng ý kiến/bằng chứng/phép kiểm tại `local/phan_bien_khoi_9_16.md`; chưa ghi nhận trao đổi trực tiếp hoặc Khôi chấp nhận.
+- [x] Kiểm độc lập tác động 30 sửa P3 trong RAM: TP giữ 5683/5438, nhãn 6816→6771, recall 83,93%/80,31%, IDSW 44/89; không sửa gói đầu vào và không coi là điểm coach. Kết quả tổng hợp trong `ket-qua/metrics_repro.md`, helper/kết quả chi tiết ở `local/audit_quang.py` và `local/audit_quang.json`.
+- [x] Hoàn thiện `report/team/2A202603056_NguyenVietQuang.md` từ số liệu thực đo, nêu AI hỗ trợ và giới hạn; chuẩn bị `local/ban_giao_quang_cho_manh.md`.
+- [x] Soạn đủ 3 câu trong `local/exit_ticket_2A202603056.md`; ví dụ đếm episode so với lượt episode-frame lấy từ bản triage nhóm hiện tại, chưa gửi.
+- [ ] Khôi đối chiếu 5 bất đồng, xử lý phản biện và xác minh các ca thiếu chứng cứ; Manh xác nhận nhận số liệu. Các file `local/` chỉ có trên máy này, được Git bỏ qua; chia sẻ qua kênh nội bộ lớp đã duyệt khi cần.
+- [ ] Quang đọc lại báo cáo/exit ticket, tham gia trình bày/chất vấn, gửi exit ticket và tự nộp URL repo trên LMS theo mục/hạn lớp xác nhận.
+
+PR #1 đã được hợp nhất vào main tại `8f9d41a`; phần bổ sung P1 tiếp tục trên nhánh `2A202603056`, không tự coi là đã được nhập vào main hay đã nộp coach.
 
 ## 0. Chốt mục tiêu, người phụ trách và mốc giờ
 
@@ -73,13 +87,13 @@ Gói hiện tại là ZIP đầy đủ nên không áp dụng nhánh tải file 
 Gốc repo hiện tại là:
 
 ```text
-/data/Home/AI20K/lab28/K5-L2A-Day28-T12-Triage-Student/
+/data/Home/AI20K/lab/lab28/K5-L2A-Day28-T12-Triage-Student/
 ```
 
 Thư mục dữ liệu cần nằm tại:
 
 ```text
-/data/Home/AI20K/lab28/K5-L2A-Day28-T12-Triage-Student/student_pack/
+/data/Home/AI20K/lab/lab28/K5-L2A-Day28-T12-Triage-Student/student_pack/
 ```
 
 - [x] Đã kiểm danh sách và đường dẫn trong ZIP trước khi giải nén: có thư mục gốc `student_pack/`, không có đường dẫn vượt thư mục hoặc liên kết tượng trưng.
@@ -316,7 +330,8 @@ python -m evalkit --episodes sequence_01 --v1
 
 ### 5.3. Hợp nhất và nộp phút 90
 
-- [ ] Mỗi người xuất phần đã gán; lưu bản tạm riêng, ví dụ `local/triage_Quang.json`, rồi chuyển qua kênh nội bộ được lớp duyệt. Không ghi đè file cuối của nhóm.
+- [x] Quang đã xuất riêng #1–8 tại `local/triage_quang_1_8.json`, có hồ sơ rà; chưa ghi đè file cuối nhóm.
+- [ ] Các thành viên còn lại xuất phần riêng; chuyển qua kênh nội bộ được lớp duyệt, Khôi hợp nhất và xử lý bất đồng.
 - [ ] Khôi nhập lần lượt các bản bằng **Nhập triage.json**. Giao diện giữ mục cũ khi xung đột; đọc danh sách trùng, giải quyết từng mục thủ công.
 - [x] Đã kiểm bằng mã: đủ 40 mục, không ngoài mẫu/trùng/sai mã, tất cả evidence có số. Thử đúng hàm nhập HTML nhận đủ 40 và bảo toàn câu trả lời cũ khi xung đột.
 - [x] Đã kiểm Chrome headless mở file HTML tự nạp bản nháp, hiển thị “Đã gán 40/40”, “có số 40/40”; giữ chỉnh sửa và fixes khi tải lại, không áp nhầm nhóm.
@@ -397,7 +412,8 @@ Recall_trong_so = tổng w[class_nhãn] của các hộp nhãn đã khớp
 - [x] Đã tạo đủ 5 bản nháp từ `templates/individual_report.md`, điền họ tên, MSSV, mã T012, vai trò, phần việc và episode được giao theo phân công.
 - [ ] Mỗi người xác nhận và bổ sung phần thực tế đã làm, đường dẫn kết quả của mình; phần được giao trong bản nháp chưa chứng minh đã thực hiện.
 - [ ] Mỗi báo cáo có một kết quả đã kiểm, cách kiểm và điều đã học; dùng số liệu tổng hợp, không chỉ liệt kê đầu việc.
-- [x] Đã có đủ năm file với tên chính xác dưới đây; hiện mới là bản nháp thông tin/phân công, chưa phải báo cáo hoàn chỉnh:
+- [x] Đã có đủ năm file với tên chính xác dưới đây. Báo cáo Quang đã hoàn thiện từ số liệu thực đo; báo cáo Giang đã nhận từ main, các phần khác theo trạng thái trong từng file.
+- [x] Quang đã bổ sung việc đã làm, đường dẫn, kết quả đã kiểm, cách kiểm, điều đã học và giới hạn AI; phần thao tác/nộp cá nhân còn để mở.
 
 | Thành viên | Đường dẫn báo cáo cá nhân |
 | --- | --- |
@@ -472,6 +488,7 @@ git push origin HEAD
 
 - [ ] Phân chia người trình bày, luyện trong 6 phút; chuẩn bị 2 phút trả lời nếu lớp dùng lịch 5 nhóm.
 - [ ] Trình bày bằng `present.pdf` đã nộp; câu hỏi chất vấn trích ít nhất một con số của nhóm được hỏi. Nếu chưa kiểm, nói rõ và đề xuất phép đo.
+- [x] Đã chuẩn bị bản nháp 3 câu cho Quang tại `local/exit_ticket_2A202603056.md`; Quang cần đọc lại và gửi.
 - [ ] Mỗi người trả lời đủ 3 câu trong `templates/exit_ticket.md`: phép đo phân biệt LBL/MDL; vì sao dùng episode thay frame kèm ví dụ; kết luận chưa chắc và phép đo bổ sung.
 - [ ] Gửi exit ticket qua kênh coach thông báo trong phút 175–180; không mặc định đây là file phải commit.
 - [ ] Sau buổi, xử lý bản dữ liệu giải nén theo yêu cầu coach, bao gồm xóa nếu được yêu cầu.
@@ -496,7 +513,7 @@ git push origin HEAD
 - [ ] `report/team/group_report.md`: kết luận, phát hiện, đếm nguyên nhân/mẫu số, giới hạn suy luận, căn cứ sửa và recall có trọng số.
 - [ ] `ket-qua/decision.md`: quyết định có số liệu, điều kiện và việc tiếp theo.
 - [ ] `ket-qua/present.pdf`: 5 slide; 6 nếu làm nâng cao; mở được và số thống nhất.
-- [ ] `report/team/2A202603056_NguyenVietQuang.md` hoàn chỉnh.
+- [x] `report/team/2A202603056_NguyenVietQuang.md` đã hoàn thiện nội dung, nêu rõ việc còn chờ cá nhân/nhóm xác nhận.
 - [ ] `report/team/2A202603024_LeTuanKhoi.md` hoàn chỉnh.
 - [ ] `report/team/2A202603073_NguyenTruongGiang.md` hoàn chỉnh.
 - [ ] `report/team/2A202603079_PhamDucManh.md` hoàn chỉnh.

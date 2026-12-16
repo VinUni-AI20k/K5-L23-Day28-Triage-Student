@@ -1,6 +1,6 @@
 # Báo cáo gửi đội mô hình — Nhóm T012
 
-> **Bản báo cáo đang hoàn thiện.** T2–T3, phép tính trọng số và bản triage tạm 40/40 đã có; các mã nguyên nhân chưa kiểm trực quan/phản biện, sửa nhãn và quyết định cuối còn chờ xác nhận.
+> **Bản báo cáo đang hoàn thiện.** T2–T3, phép tính trọng số và bản triage tạm 40/40 đã có; P1 đã rà số liệu #1–8 và phản biện số liệu #9–16, các mã nguyên nhân còn chờ xác minh trực quan/thống nhất; sửa nhãn và quyết định cuối còn chờ xác nhận.
 
 ## Kết luận ngắn
 
@@ -15,11 +15,11 @@
 | SNS | 12 | 40 |
 | PRC | 3 | 40 |
 
-40 mã trên giữ theo bản tạm Khôi/P2 đã đưa vào main; chưa được kiểm BEV, phản biện hoặc coach xác nhận. Chưa đánh giá xác suất đúng cho các mã này. Mẫu ưu tiên loại lỗi, có thể chồng hộp/frame; chưa quy phần giảm recall theo các tỉ lệ nguyên nhân này.
+40 mã trên giữ theo bản tạm Khôi/P2 đã đưa vào main; P1 đã phản biện số liệu 8 ca của Khôi và có 5 đề xuất đổi mã trong 8 ca của mình; còn chờ Khôi xử lý bất đồng và nhóm kiểm BEV; chưa có xác nhận đúng nguyên nhân từ coach. Chưa đánh giá xác suất đúng cho các mã này. Mẫu ưu tiên loại lỗi, có thể chồng hộp/frame; chưa quy phần giảm recall theo các tỉ lệ nguyên nhân này.
 
 ## Căn cứ sửa nhãn
 
-Đã nhận `ket-qua/fixes.csv` gồm 30 thao tác từ P3/main (PR #2). Bộ kiểm HTML xác nhận 30/30 dòng hợp lệ theo thứ tự, gồm các ID mới sau split. Căn cứ LiDAR và phép đo trước/sau do P3 ghi trong [báo cáo cá nhân](2A202603073_NguyenTruongGiang.md); nhóm cần đối chiếu phần căn cứ và cập nhật kết quả chất lượng nhãn khi coach trả. Không dùng mức khớp dự đoán làm căn cứ sửa.
+Đã nhận `ket-qua/fixes.csv` gồm 30 thao tác từ P3/main (PR #2). Bộ kiểm HTML xác nhận 30/30 dòng hợp lệ theo thứ tự, gồm các ID mới sau split. Căn cứ LiDAR và phép đo trước/sau do P3 ghi trong [báo cáo cá nhân](2A202603073_NguyenTruongGiang.md); nhóm cần đối chiếu phần căn cứ và cập nhật kết quả chất lượng nhãn khi coach trả. P1 kiểm độc lập trên bản sao RAM: mẫu số 6816→6771, TP giữ 5683/5438, recall thành 83,93%/80,31%, IDSW 44/89; chi tiết trong `ket-qua/metrics_repro.md`. Recall tăng do giảm mẫu số, chưa phải điểm chất lượng nhãn từ coach. Không dùng mức khớp dự đoán làm căn cứ sửa.
 
 ## Phát hiện và khuyến nghị
 
